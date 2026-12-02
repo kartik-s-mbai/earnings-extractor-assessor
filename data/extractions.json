@@ -1929,5 +1929,128 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/0001943896-26-000063-index.htm",
     "saved_at": "2026-12-02T06:08:01+08:00"
+  },
+  {
+    "cik": "1807794",
+    "company": "Credo Technology Group Holding Ltd",
+    "accession": "0001628280-26-076473",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 540.189,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 540,189"
+      },
+      "operating_income": {
+        "value": 144.082,
+        "unit": "USD millions",
+        "quote": "Operating income | 144,082"
+      },
+      "net_income": {
+        "value": 156.977,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 156,977"
+      },
+      "diluted_eps": {
+        "value": 0.8,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.80"
+      }
+    },
+    "guidance": {
+      "text": "Credo expects revenue of between $645.0 million and $655.0 million for the third quarter of fiscal 2027.",
+      "quote": "Revenue is expected to be between $645.0 million and $655.0 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the quarter was a record, with revenue of $540.2 million, up 102% on the year.",
+        "quote": "Credo delivered record financial results in the second quarter of fiscal 2027, with revenue of $540.2 million and non-GAAP net income of $271.1 million, growing 102% and 112% year-over-year, respectively."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the company's connectivity strategy positions it to benefit from fast-growing connectivity markets.",
+        "quote": "Our full-spectrum connectivity strategy positions us to capitalize on the rapidly expanding front-end, scale-out, scale-up and scale-in connectivity markets."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects third-quarter revenue of between $645.0 million and $655.0 million.",
+        "quote": "Revenue is expected to be between $645.0 million and $655.0 million"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results a record and describes a rapidly expanding market, with no headwind mentioned in his words."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1807794-0001628280-26-076473.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/0001628280-26-076473-index.htm",
+    "saved_at": "2026-12-03T06:08:46+08:00"
+  },
+  {
+    "cik": "1069533",
+    "company": "RGC RESOURCES INC",
+    "accession": "0001437749-26-038555",
+    "release_date": "2026-12-01",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 14.95767,
+        "unit": "USD millions",
+        "quote": "Operating revenues | $ | 14,957,670"
+      },
+      "operating_income": {
+        "value": 0.024039,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | 24,039"
+      },
+      "net_income": {
+        "value": -0.474217,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (474,217 | )"
+      },
+      "diluted_eps": {
+        "value": -0.05,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (0.05 | )"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company achieved modest earnings growth for the year in a challenging environment.",
+        "quote": "We were pleased to experience modest earnings growth in a challenging environment."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says inflation, a major winter storm and the loss of a large industrial customer made the year more complex.",
+        "quote": "Operating a utility in an inflationary economy adds complexity to a year that already included a major winter storm and the closure of a significant, long-term industrial customer."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the company set a record for gas delivery for the second year running.",
+        "quote": "For the second consecutive year, we set a record for gas delivery to our customers, doing so safely and efficiently."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO is pleased with modest growth but names inflation, a winter storm and a lost industrial customer as challenges."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1069533-0001437749-26-038555.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
+    "saved_at": "2026-12-03T06:08:46+08:00"
   }
 ]
