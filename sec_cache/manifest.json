@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T00:45:00+08:00",
+  "fetched_at": "2026-12-03T00:59:46+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,91 +16,91 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-01&enddt=2026-12-02",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 863 ms"
+      "detail": "HTTP 200, 18 KB in 277 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 243 ms"
+      "detail": "HTTP 200, 148 KB in 216 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 92 ms"
+      "detail": "HTTP 200, 156 KB in 212 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 141 ms"
+      "detail": "HTTP 200, 153 KB in 262 ms"
     },
     {
       "name": "Credo Technology Group Holding Ltd filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 170 ms"
+      "detail": "HTTP 200, 1 KB in 75 ms"
     },
     {
       "name": "Credo Technology Group Holding Ltd press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026076473/credoq22027ex-991.htm",
       "ok": true,
-      "detail": "HTTP 200, 215 KB in 188 ms"
+      "detail": "HTTP 200, 215 KB in 131 ms"
     },
     {
       "name": "RGC RESOURCES INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 122 ms"
+      "detail": "HTTP 200, 1 KB in 50 ms"
     },
     {
       "name": "RGC RESOURCES INC filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/0001437749-26-038555-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 202 ms"
+      "detail": "HTTP 200, 10 KB in 62 ms"
     },
     {
       "name": "RGC RESOURCES INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1069533/000143774926038555/ex_1002162.htm",
       "ok": true,
-      "detail": "HTTP 200, 93 KB in 121 ms"
+      "detail": "HTTP 200, 93 KB in 146 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 187 ms"
+      "detail": "HTTP 200, 3,175 KB in 302 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 190 ms"
+      "detail": "HTTP 200, 4,447 KB in 326 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 136 ms"
+      "detail": "HTTP 200, 2,745 KB in 290 ms"
     },
     {
       "name": "Credo Technology Group Holding Ltd company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807794.json",
       "ok": true,
-      "detail": "HTTP 200, 898 KB in 166 ms"
+      "detail": "HTTP 200, 898 KB in 262 ms"
     },
     {
       "name": "RGC RESOURCES INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069533.json",
       "ok": true,
-      "detail": "HTTP 200, 2,867 KB in 327 ms"
+      "detail": "HTTP 200, 2,867 KB in 383 ms"
     },
     {
       "name": "Surrozen, Inc./DE company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001824893.json",
       "ok": true,
-      "detail": "HTTP 200, 836 KB in 252 ms"
+      "detail": "HTTP 200, 836 KB in 273 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -118,25 +118,25 @@
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 251 ms"
+      "detail": "HTTP 200, 2,249 KB in 616 ms"
     },
     {
       "name": "HP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json",
       "ok": true,
-      "detail": "HTTP 200, 4,841 KB in 148 ms"
+      "detail": "HTTP 200, 4,841 KB in 349 ms"
     },
     {
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 127 ms"
+      "detail": "HTTP 200, 1,242 KB in 455 ms"
     },
     {
       "name": "Rubrik, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
       "ok": true,
-      "detail": "HTTP 200, 562 KB in 108 ms"
+      "detail": "HTTP 200, 562 KB in 221 ms"
     }
   ],
   "files": [
