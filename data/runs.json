@@ -7661,5 +7661,231 @@
       }
     ],
     "offline": false
+  },
+  {
+    "run_at": "2026-12-04T06:37:59+08:00",
+    "agent": "assessor",
+    "brief": "briefs/2026-12-04-assess.md",
+    "brief_checked": true,
+    "sources": {
+      "ok": 9,
+      "total": 11,
+      "failures": [
+        {
+          "name": "Permianville Royalty Trust company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403)"
+        },
+        {
+          "name": "PermRock Royalty Trust company facts",
+          "detail": "blocked_by_routine_network: data.sec.gov (the network proxy answered 403); not asked again in this run"
+        }
+      ]
+    },
+    "counts": {
+      "to_assess": 11,
+      "checked": 11,
+      "rechecks": 9,
+      "confirmed": 19,
+      "mismatch": 0,
+      "cannot_check": 25
+    },
+    "companies": [
+      {
+        "cik": "1824893",
+        "company": "Surrozen, Inc./DE",
+        "accession": "0001193125-26-426828",
+        "period_label": "financing announcement of 20 October 2026, no quarter given",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1520048",
+        "company": "Permianville Royalty Trust",
+        "accession": "0001104659-26-129695",
+        "period_label": "monthly distribution announcement of 18 November 2026, no quarter given",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1724009",
+        "company": "PermRock Royalty Trust",
+        "accession": "0001193125-26-467918",
+        "period_label": "monthly distribution announcement of 19 November 2026, no quarter given",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "885245",
+        "company": "BUCKLE INC",
+        "accession": "0000885245-26-000041",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 0,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "47217",
+        "company": "HP INC",
+        "accession": "0000047217-26-000054",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1901637",
+        "company": "USCB FINANCIAL HOLDINGS, INC.",
+        "accession": "0000927089-26-000198",
+        "period_label": "portfolio repositioning announcement of 25 November 2026, no quarter given",
+        "recheck": true,
+        "confirmed": 0,
+        "mismatch": 0,
+        "cannot_check": 4,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1943896",
+        "company": "Rubrik, Inc.",
+        "accession": "0001943896-26-000063",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1807794",
+        "company": "Credo Technology Group Holding Ltd",
+        "accession": "0001628280-26-076473",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": true,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 2,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "1069533",
+        "company": "RGC RESOURCES INC",
+        "accession": "0001437749-26-038555",
+        "period_label": "quarter ended 30 September 2026",
+        "recheck": true,
+        "confirmed": 3,
+        "mismatch": 0,
+        "cannot_check": 1,
+        "claims_match": 1,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      },
+      {
+        "cik": "1808997",
+        "company": "American Outdoor Brands, Inc.",
+        "accession": "0001808997-26-000060",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 4,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 5
+        }
+      },
+      {
+        "cik": "14693",
+        "company": "BROWN FORMAN CORP",
+        "accession": "0000014693-26-000055",
+        "period_label": "quarter ended 31 October 2026",
+        "recheck": false,
+        "confirmed": 4,
+        "mismatch": 0,
+        "cannot_check": 0,
+        "claims_match": 3,
+        "claims_mismatch": 0,
+        "ratings": {
+          "S1": 5,
+          "S2": 5,
+          "S3": 4
+        }
+      }
+    ],
+    "headline": "Checked 11 extractions: 19 figures confirmed, 0 mismatches, 25 cannot check.",
+    "radar_check": {
+      "watch_run_at": "2026-12-04T06:08:14+08:00",
+      "watch_brief": "briefs/2026-12-04-watch.md",
+      "brief_says": 37,
+      "saved_for_run": 37,
+      "match": true
+    },
+    "offline": false
   }
 ]
