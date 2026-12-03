@@ -1,0 +1,405 @@
+Company: BROWN FORMAN CORP (CIK 14693)
+Accession: 0000014693-26-000055
+Results released: 2026-12-03
+Press release: https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/fy27_q2xer-wdataevergreen.htm
+Filing: https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/0000014693-26-000055-index.htm
+Saved: 2026-12-04T06:08:14+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 fy27_q2xer-wdataevergreen.htm EX-99.1
+NEWS RELEASE
+BROWN-FORMAN REPORTS FIRST HALF FISCAL 2027 RESULTS; REAFFIRMS FULL-YEAR OUTLOOK
+December 3, 2026, LOUISVILLE, KY — Brown-Forman Corporation (NYSE: BFA, BFB) reported financial results for its second quarter and first half of fiscal 2027, ended October 31, 2026. Second quarter reported net sales decreased 2%1 to $1.0 billion (-3% on an organic basis2) compared to the same prior-year period. In the quarter, reported operating income increased 1% to $308 million (+1% on an organic basis) and diluted earnings per share increased 2% to $0.48.
+For the first six months of the fiscal year, the company’s reported net sales decreased 2% to $1.9 billion (-2% on an organic basis) compared to the same prior-year period. First half reported operating income decreased 1% to $560 million (+2% on an organic basis) and diluted earnings per share increased 4% to $0.86.
+"We are reaffirming our fiscal 2027 outlook, supported by continued growth from New Mix and Jack Daniel's Tennessee Blackberry," said President and Chief Executive Officer Lawson Whiting. "While conditions remain soft in the United States and several Developed International markets, we're focused on scaling what's working, strengthening the core of our portfolio, and delivering the year."
+First Half of Fiscal 2027 Highlights
+•Net sales declines were led by the end of the Korbel relationship3, declines in Jack Daniel’s Tennessee Whiskey, and lower used barrel sales, partially offset by the growth of New Mix.
+•From a geographic perspective, net sales declines in Developed International3 markets and the United States were partially offset by growth in Emerging3 markets.
+•Gross margin contracted 30 basis points driven by the negative effect of foreign exchange and the impact of the Jack Daniel’s Country Cocktails business model change (JDCC transition), partially offset by lower costs.
+•Cash flows from operations grew by $43 million to $335 million and free cash flow2 increased by $75 million to $311 million.
+•The Brown-Forman Board of Directors approved an increase to the quarterly cash dividend for the 43rd consecutive year.
+First Half of Fiscal 2027 Brand Results
+•Net sales for Whiskey3 products decreased 2% (-1% organic) driven by declines of Jack Daniel’s Tennessee Whiskey and Jack Daniel’s Tennessee Honey, lower volumes of Gentleman Jack, and the negative effect of foreign exchange. These declines were partially offset by the continued international launch of Jack Daniel’s Tennessee Blackberry.
+•Net sales for the Ready-to-Drink portfolio increased 15% (+5% organic) led by New Mix, which increased 31% (+22% organic), the impact of the JDCC transition, and the positive effect of foreign exchange. These increases were partially offset by lower volumes of the Jack Daniel’s RTD/RTP portfolio.
+•Net sales for the Tequila3 portfolio declined 8% (-9% organic). Herradura’s net sales declined 14% (-16% organic), led by lower volumes in the United States, partially due to an estimated net decrease in distributor inventories. el Jimador’s net sales declined 5% (-5% organic) primarily due to lower volumes in Colombia due to the timing of distributor ordering patterns.
+•Rest of Portfolio’s3 net sales declined 25% (-12% organic) reflecting the end of the Korbel relationship and declines of Diplomático and Gin Mare in Developed International markets.
+•Net sales for non-branded and bulk decreased 55% (-55% organic) largely due to lower used barrel sales.
+First Half of Fiscal 2027 Market Results
+•Net sales in the United States decreased 3% (-3% organic) driven by lower volumes of Jack Daniel's Tennessee Blackberry following the prior-year product launch and the end of the Korbel relationship, partially offset by the impact of the JDCC transition and the launch of New Mix.
+•Net sales in Developed International markets decreased 5% (-6% organic) impacted by lower volumes of Jack Daniel’s Tennessee Whiskey in Germany, France, and the United Kingdom.
+•Net sales in Emerging markets increased 7% (+6% organic) benefitting from the continued international launch of Jack Daniel’s Tennessee Blackberry, led by Brazil, and the double-digit growth of New Mix in Mexico.
+•While geopolitical headwinds in the Middle East remain, Travel Retail’s3 net sales were flat (flat organic), as the launch of Jack Daniel’s Tennessee Blackberry was offset by lower volumes of Gentleman Jack and Gin Mare.
+2
+First Half of Fiscal 2027 Other P&L Items
+•Gross profit decreased 2% (-1% organic). Gross margin contracted 30 basis points to 59.2% driven by the negative effect of foreign exchange, the impact of the JDCC transition, and unfavorable price/mix. These decreases were partially offset by lower costs and the end of the Korbel relationship.
+•Advertising expense decreased 8% (-7% organic) reflecting a shift in the timing of Jack Daniel’s Tennessee Whiskey spend.
+•Selling, general, and administrative (SG&A) expenses increased 3% (+2% organic) mainly due to the timing of costs related to targeted organizational realignments.
+•Operating income decreased 1% (+2% organic) resulting in an operating margin increase of 20 basis points to 29.1%. The operating margin increase was primarily due to lower operating expenses, partially offset by gross margin contraction.
+•Diluted earnings per share increased to $0.86 driven by the lower non-operating postretirement expense and the accretive impact from share repurchases executed in the prior fiscal year, partially offset by lower operating income.
+First Half of Fiscal 2027 Financial Stewardship
+On November 18, 2026, the Brown-Forman Board of Directors approved an increase of 2% to the quarterly cash dividend from $0.2310 per share to $0.2356 per share on its Class A and Class B Common Stock. The dividend is payable on January 4, 2027, to stockholders of record on December 7, 2026. Brown-Forman, a member of the S&P 500 Dividend Aristocrats Index, has paid regular quarterly cash dividends for 83 consecutive years and has increased the regular dividend for 43 consecutive years.
+In addition, cash flows from operations grew $43 million to $335 million, primarily reflecting disciplined working capital management. Free cash flow increased $75 million to $311 million, driven by strong operating cash flow generation and lower capital expenditure needs.
+3
+Fiscal 2027 Outlook
+We anticipate the operating environment for fiscal 2027 to remain challenging, as macroeconomic pressures and geopolitical instability continue to negatively impact consumer behavior and beverage alcohol consumption, particularly within developed markets. We remain committed to building our business for the long term while focusing intensely on the variables within our control. We believe we will benefit in fiscal 2027 from our previously announced restructuring initiative and U.S. distributor changes, and continued new product innovation, such as the expansion of Jack Daniel’s Tennessee Blackberry. Considering these factors, we expect the following in fiscal 2027:
+•Organic net sales to be approximately flat.
+•Organic operating income to decline in the 3% to 5% range.
+•Our effective tax rate to be in the range of approximately 20% to 22%.
+•Capital expenditures planned to be in the range of $60 to $70 million.
+Conference Call Details
+Brown-Forman will host a conference call to discuss these results at 10:00 a.m. (ET) today. A live audio broadcast of the conference call, and the accompanying presentation slides, will be available via
+Brown-Forman’s website, brown-forman.com, through a link to “Investors/Events & Presentations.” A digital audio recording of the conference call and the presentation slides will also be posted on the website and will be available for at least 30 days following the conference call.
+Brown-Forman Corporation is a global leader in the spirits industry, responsibly building exceptional beverage alcohol brands for more than 155 years. Headquartered in Louisville, Kentucky, we are guided by our founding promise, “Nothing Better in the Market.” Our premium portfolio includes the Jack Daniel’s Family of Brands, Woodford Reserve, Old Forester, New Mix, el Jimador, Herradura, The Glendronach, Glenglassaugh, Benriach, Diplomático Rum, Gin Mare, Fords Gin, Chambord, and Slane. With approximately 4,900 employees worldwide, we proudly share our passion for fine-quality spirits in more than 170 countries. Learn more at brown-forman.com and stay connected with us on LinkedIn, Instagram, and X.
+Contacts:
+Elizabeth Conway, Director, External Communications
+Elizabeth_Conway@b-f.com
+Sue Perram, Vice President, Director, Investor Relations
+Sue_Perram@b-f.com
+4
+Important Information on Forward-Looking Statements:
+This press release contains statements, estimates, and projections that are “forward-looking statements” as defined under U.S. federal securities laws. Words such as “aim,” “ambition,” “anticipate,” “aspire,” “believe,” “can,” “continue,” “could,” “envision,” “estimate,” “expect,” “expectation,” “intend,” “may,” “might,” “plan,” “potential,” “project,” “pursue,” “see,” “seek,” “should,” “will,” “would,” and similar words indicate forward-looking statements, which speak only as of the date we make them. Except as required by law, we do not intend to update or revise any forward-looking statement, whether as a result of new information, future events, or otherwise. By their nature, forward-looking statements involve risks, uncertainties, and other factors (many beyond our control) that could cause our actual results to differ materially from those expressed in or implied by the forward-looking statements. These risks and uncertainties include, but are not limited to:
+•Our substantial dependence upon the continued growth of the Jack Daniel’s family of brands
+•Substantial competition from new entrants, consolidations by competitors and retailers, and other competitive activities, such as pricing actions (including price reductions, promotions, discounting, couponing, or free goods), marketing, category expansion, product introductions, or entry or expansion in our geographic markets or distribution networks
+•Disruption of our distribution network or inventory fluctuations in our products by distributors, wholesalers, or retailers
+•Risks from changes to the trade policies, tariffs, and import and export regulations of the United States or foreign governments and the effectiveness of our actions to mitigate the negative impact on our margins, sales, and/or distributors
+•Changes in consumer preferences, consumption, or purchase patterns – particularly away from larger producers in favor of small distilleries or local producers, or away from brown spirits, our premium products, or spirits generally, and our ability to anticipate or react to them; further legalization of marijuana; bar, restaurant, travel, or other on-premise declines; shifts in demographic or health and wellness trends; or unfavorable consumer reaction to new products, line extensions, package changes, product reformulations, or other product innovation
+•Route-to-consumer changes that affect the timing of our sales, temporarily disrupt the marketing or sale of our products, or result in higher fixed costs
+•Production facility, aging warehouse, or supply chain disruption
+•Imprecision in supply/demand forecasting
+•Higher costs, lower quality, or unavailability of energy, water, raw materials, product ingredients, or labor
+•Risks associated with acquisitions, dispositions, business partnerships, or investments – such as acquisition integration, termination difficulties or costs, or impairment in recorded value
+•Unfavorable global or regional economic conditions and related economic slowdowns or recessions, low consumer confidence, high unemployment, weak credit or capital markets, budget deficits, burdensome government debt, austerity measures, higher interest rates, higher taxes, political instability, higher inflation, deflation, lower returns on pension assets, or lower discount rates for pension obligations
+•Negative publicity related to our company, products, brands, marketing, executive leadership, employees, Board of Directors, family stockholders, operations, business performance, or prospects, as such risks may be increased due to social media
+•Product recalls or other product liability claims, product tampering, contamination, or quality issues
+•Failure to attract or retain key executive or employee talent
+•Impact of health epidemics and pandemics, and the risk of the resulting negative economic impacts and related governmental actions
+•Risks associated with being a U.S.-based company with a global business, including commercial, political, and financial risks; local labor policies and conditions; compliance with local trade practices and other regulations; terrorism, kidnapping, extortion, or other types of violence; and health pandemics
+•Failure to comply with anti-corruption laws, trade sanctions and restrictions, or similar laws or regulations
+•Fluctuations in foreign currency exchange rates, particularly due to a stronger U.S. dollar
+•A downgrade or potential downgrade of our credit ratings
+•Changes in laws, regulatory measures, or governmental policies, especially those affecting production, importation, marketing, labeling, pricing, distribution, sale, or consumption of our beverage alcohol products
+•Tax rate changes (including excise, corporate, sales or value-added taxes, property taxes, payroll taxes, import and export duties, and tariffs) or changes in related reserves, changes in tax rules or accounting standards, and the unpredictability and suddenness with which they can occur
+•Decline in the social acceptability of beverage alcohol in significant markets
+•Significant additional labeling or warning requirements or limitations on availability of our beverage alcohol products
+•Counterfeiting and inadequate protection of our intellectual property rights
+•Significant legal disputes and proceedings, or government investigations
+•Cyberbreach or failure or corruption of our key information technology systems or those of our suppliers, customers, or direct and indirect business partners, or failure to comply with personal data protection laws
+•Our status as a family “controlled company” under New York Stock Exchange rules, and our dual-class share structure
+For further information on these and other risks, please see the risks and uncertainties described in Part I, Item 1A. Risk Factors of our 2026 Form 10-K, and those described from time to time in our reports on Form 10-Q filed with the SEC
+5
+Brown-Forman Corporation
+Unaudited Consolidated Statements of Operations
+For the Three Months Ended October 31, 2025 and 2026
+(Dollars in millions, except per share amounts)
+2025 | 2026 | Change
+Net sales | $ | 1,036 | $ | 1,015 | (2%)
+Cost of sales | 421 | 423 | 0%
+Gross profit | 615 | 592 | (4%)
+Advertising expenses | 126 | 114 | (10%)
+Selling, general, and administrative expenses | 187 | 188 | 1%
+Restructuring and other charges | 4 | — | (100%)
+Other expense (income), net | (7) | (18)
+Operating income | 305 | 308 | 1%
+Non-operating postretirement expense | 3 | 2
+Interest expense, net | 23 | 23
+Income before income taxes | 279 | 283 | 1%
+Income taxes | 55 | 62
+Net income | $ | 224 | $ | 221 | (1%)
+Earnings per share:
+Basic | $ | 0.47 | $ | 0.48 | 2%
+Diluted | $ | 0.47 | $ | 0.48 | 2%
+Gross margin | 59.3 | % | 58.4 | %
+Operating margin | 29.4 | % | 30.4 | %
+Effective tax rate | 20.2 | % | 22.1 | %
+Cash dividends paid per common share | $ | 0.2265 | $ | 0.2310
+Shares (in thousands) used in the
+calculation of earnings per share
+Basic | 471,873 | 458,864
+Diluted | 472,607 | 459,609
+Note: Totals may differ due to rounding.
+6
+Brown-Forman Corporation
+Unaudited Consolidated Statements of Operations
+For the Six Months Ended October 31, 2025 and 2026
+(Dollars in millions, except per share amounts)
+2025 | 2026 | Change
+Net sales | $ | 1,960 | $ | 1,926 | (2%)
+Cost of sales | 793 | 785 | (1%)
+Gross profit | 1,167 | 1,141 | (2%)
+Advertising expenses | 246 | 228 | (8%)
+Selling, general, and administrative expenses | 364 | 373 | 3%
+Restructuring and other charges | 16 | — | (100%)
+Other expense (income), net | (24) | (20)
+Operating income | 565 | 560 | (1%)
+Non-operating postretirement expense | 22 | 3
+Interest expense, net | 44 | 45
+Income before income taxes | 499 | 512 | 2%
+Income taxes | 105 | 115
+Net income | $ | 394 | $ | 397 | 1%
+Earnings per share:
+Basic | $ | 0.83 | $ | 0.86 | 4%
+Diluted | $ | 0.83 | $ | 0.86 | 4%
+Gross margin | 59.5 | % | 59.2 | %
+Operating margin | 28.9 | % | 29.1 | %
+Effective tax rate | 21.2 | % | 22.5 | %
+Cash dividends paid per common share | $ | 0.4530 | $ | 0.4620
+Shares (in thousands) used in the
+calculation of earnings per share
+Basic | 472,233 | 458,841
+Diluted | 472,720 | 459,561
+Note: Totals may differ due to rounding.
+7
+Brown-Forman Corporation
+Unaudited Condensed Consolidated Balance Sheets
+(Dollars in millions)
+April 30, 2026 | October 31, 2026
+Assets:
+Cash and cash equivalents | $ | 308 | $ | 475
+Accounts receivable, net | 832 | 966
+Inventories | 2,543 | 2,494
+Other current assets | 308 | 258
+Total current assets | 3,991 | 4,193
+Property, plant, and equipment, net | 1,116 | 1,078
+Goodwill | 1,522 | 1,490
+Other intangible assets | 943 | 921
+Other assets | 322 | 333
+Total assets | $ | 7,894 | $ | 8,015
+Liabilities:
+Accounts payable and accrued expenses | $ | 795 | $ | 756
+Accrued income taxes | 18 | 32
+Short-term borrowings | 68 | —
+Current portion of long-term debt | 351 | —
+Total current liabilities | 1,232 | 788
+Long-term debt | 2,083 | 2,577
+Deferred income taxes | 207 | 192
+Accrued postretirement benefits | 172 | 171
+Other liabilities | 180 | 147
+Total liabilities | 3,874 | 3,875
+Stockholders’ equity | 4,020 | 4,140
+Total liabilities and stockholders’ equity | $ | 7,894 | $ | 8,015
+Note: Totals may differ due to rounding.
+8
+Brown-Forman Corporation
+Unaudited Condensed Consolidated Statements of Cash Flows
+For the Six Months Ended October 31, 2025 and 2026
+(Dollars in millions)
+2025 | 2026
+Cash provided by operating activities | $ | 292 | $ | 335
+Cash flows from investing activities:
+Proceeds from sale of cooperage assets | 33 | —
+Additions to property, plant, and equipment | (56) | (24)
+Other | — | (1)
+Cash provided by (used for) investing activities | (23) | (25)
+Cash flows from financing activities:
+Net change in short-term borrowings | (84) | (68)
+Repayment of long-term debt | — | (343)
+Proceeds from long-term debt | — | 500
+Payments of withholding taxes related to stock-based awards | (1) | (3)
+Acquisition of treasury stock | (99) | —
+Dividends paid | (214) | (212)
+Other | (1) | (9)
+Cash used for financing activities | (399) | (135)
+Effect of exchange rate changes | 5 | (8)
+Net increase (decrease) in cash, cash equivalents, and restricted cash | (125) | 167
+Cash, cash equivalents, and restricted cash at beginning of period | 463 | 327
+Cash, cash equivalents, and restricted cash at end of period | 338 | 494
+Less: Restricted cash at end of period | (19) | (19)
+Cash and cash equivalents at end of period | $ | 319 | $ | 475
+Note: Totals may differ due to rounding.
+9
+Schedule A
+Brown-Forman Corporation
+Supplemental Statement of Operations Information (Unaudited)
+Percentage change versus the prior-year period ended | October 31, 2026
+3 Months | 6 Months
+Reported change in net sales | (2 | %) | (2 | %)
+Acquisitions and divestitures | — | % | 1 | %
+Other Items* | (1 | %) | (1 | %)
+Foreign exchange | — | % | — | %
+Organic* change in net sales | (3 | %) | (2 | %)
+Reported change in gross profit | (4 | %) | (2 | %)
+Acquisitions and divestitures | — | % | — | %
+Other Items* | 1 | % | — | %
+Foreign exchange | 1 | % | 1 | %
+Organic change in gross profit | (2 | %) | (1 | %)
+Reported change in advertising expenses | (10 | %) | (8 | %)
+Acquisitions and divestitures | — | % | 1 | %
+Other Items* | — | % | — | %
+Foreign exchange | — | % | — | %
+Organic change in advertising expenses | (10 | %) | (7 | %)
+Reported change in SG&A | 1 | % | 3 | %
+Acquisitions and divestitures | — | % | — | %
+Other Items* | (2 | %) | (1 | %)
+Foreign exchange | 1 | % | — | %
+Organic change in SG&A | (1 | %) | 2 | %
+Reported change in operating income | 1 | % | (1 | %)
+Acquisitions and divestitures | (3 | %) | — | %
+Other Items* | 2 | % | 2 | %
+Foreign exchange | 1 | % | 2 | %
+Organic change in operating income | 1 | % | 2 | %
+*See “Note 2 - Non-GAAP Financial Measures” for details on our use of Non-GAAP financial measures, how these measures are calculated, and the reasons why we believe this information is useful to readers.
+Note: Totals may differ due to rounding.
+10
+Schedule B
+Brown-Forman Corporation
+Supplemental Statement of Operations Information (Unaudited)
+Six Months Ended October 31, 2026
+Supplemental Information^
+Volumes (9-Liter Cases) | Net Sales % Change vs. Prior-Year Period
+Product Category / Brand Family / Brand^ | Depletions (Millions)* | % Change vs. Prior-Year Period | Shipments (Millions)* | % Change vs. Prior-Year Period | Reported | Acquisitions and Divestitures | Other Items | Foreign Exchange | Organic^
+Whiskey | 10.1 | (1 | %) | 10.5 | — | % | (2 | %) | — | % | — | % | 1 | % | (1 | %)
+JDTW | 6.4 | (3 | %) | 6.6 | (1 | %) | (2 | %) | — | % | — | % | 1 | % | (1 | %)
+JDTH | 0.9 | (6 | %) | 0.9 | (5 | %) | (6 | %) | — | % | — | % | — | % | (6 | %)
+Gentleman Jack | 0.3 | (11 | %) | 0.4 | (12 | %) | (12 | %) | — | % | — | % | 2 | % | (10 | %)
+JDTA | 0.5 | (3 | %) | 0.6 | (3 | %) | (5 | %) | — | % | — | % | 1 | % | (4 | %)
+JDTF | 0.3 | (10 | %) | 0.3 | (11 | %) | (13 | %) | — | % | — | % | — | % | (13 | %)
+Woodford Reserve | 0.9 | 5 | % | 0.9 | 1 | % | 2 | % | — | % | — | % | — | % | 2 | %
+Old Forester | 0.2 | 1 | % | 0.2 | (7 | %) | 1 | % | — | % | — | % | — | % | 1 | %
+Rest of Whiskey | 0.6 | 53 | % | 0.7 | 33 | % | 9 | % | — | % | — | % | — | % | 9 | %
+Ready-to-Drink | 11.9 | 7 | % | 12.0 | 7 | % | 15 | % | — | % | (5 | %) | (5 | %) | 5 | %
+JD RTD/RTP | 4.8 | (6 | %) | 4.9 | (6 | %) | 6 | % | — | % | (9 | %) | (3 | %) | (6 | %)
+New Mix | 7.0 | 17 | % | 7.1 | 16 | % | 31 | % | — | % | — | % | (9 | %) | 22 | %
+Tequila | 0.9 | (3 | %) | 1.0 | (5 | %) | (8 | %) | — | % | — | % | (1 | %) | (9 | %)
+el Jimador | 0.6 | (2 | %) | 0.7 | (4 | %) | (5 | %) | — | % | — | % | (1 | %) | (5 | %)
+Herradura | 0.2 | (9 | %) | 0.2 | (14 | %) | (14 | %) | — | % | — | % | (2 | %) | (16 | %)
+Rest of Portfolio | 0.4 | (5 | %) | 0.4 | (8 | %) | (25 | %) | 13 | % | — | % | 1 | % | (12 | %)
+Non-branded and bulk | NA | NA | NA | NA | (55 | %) | — | % | — | % | — | % | (55 | %)
+Total Portfolio | 23.4 | 3 | % | 23.9 | 3 | % | (2 | %) | 1 | % | (1 | %) | — | % | (2 | %)
+Other Brands and Aggregations
+Jack Daniel's Family | 13.8 | (3 | %) | 14.2 | (2 | %) | (1 | %) | — | % | (1 | %) | — | % | (2 | %)
+American Whiskey | 10.0 | (1 | %) | 10.4 | — | % | (2 | %) | — | % | — | % | 1 | % | (1 | %)
+Diplomático | 0.1 | (7 | %) | 0.2 | (9 | %) | (14 | %) | — | % | — | % | — | % | (14 | %)
+Gin Mare | 0.1 | (14 | %) | 0.1 | (14 | %) | (16 | %) | — | % | — | % | 1 | % | (15 | %)
+^See “Note 2 - Non-GAAP Financial Measures” for details on our use of Non-GAAP financial measures, how these measures are calculated, and the reasons why we believe this information is useful to readers. See “Note 3 - Definitions” for details on our brand aggregations and other metrics.
+*Volumes are adjusted to remove increases or decreases related to acquired and divested brands for periods not comparable year over year. For additional information concerning acquisitions and divestitures impacting depletions and shipments, see the applicable defined terms in “Note 2 – Non-GAAP Financial Measures.”
+Note: Totals may differ due to rounding.
+11
+Schedule C
+Brown-Forman Corporation
+Supplemental Statement of Operations Information (Unaudited)
+Six Months Ended October 31, 2026
+Net Sales % Change vs. Prior-Year Period
+Geographic Area^ | Reported | Acquisitions and Divestitures | Other Items | Foreign Exchange | Organic^
+United States | (3 | %) | 2 | % | (2 | %) | — | % | (3 | %)
+Developed International | (5 | %) | — | % | — | % | (1 | %) | (6 | %)
+Germany | (8 | %) | — | % | — | % | — | % | (7 | %)
+Australia | 2 | % | — | % | — | % | (5 | %) | (3 | %)
+United Kingdom | (4 | %) | — | % | — | % | (2 | %) | (6 | %)
+France | (13 | %) | — | % | — | % | — | % | (13 | %)
+Spain | (13 | %) | — | % | — | % | — | % | (13 | %)
+Rest of Developed International | (5 | %) | — | % | — | % | 2 | % | (3 | %)
+Emerging | 7 | % | — | % | — | % | — | % | 6 | %
+Mexico | 15 | % | — | % | — | % | (8 | %) | 7 | %
+Poland | (21 | %) | — | % | — | % | — | % | (20 | %)
+Brazil | (9 | %) | — | % | — | % | — | % | (9 | %)
+Türkiye | (17 | %) | — | % | — | % | 24 | % | 7 | %
+Rest of Emerging | 20 | % | — | % | — | % | 1 | % | 21 | %
+Travel Retail | — | % | — | % | — | % | — | % | — | %
+Non-branded and bulk | (55 | %) | — | % | — | % | — | % | (55 | %)
+Total | (2 | %) | 1 | % | (1 | %) | — | % | (2 | %)
+^See “Note 2 - Non-GAAP Financial Measures” for details on our use of Non-GAAP financial measures, how these measures are calculated, and the reasons why we believe this information is useful to readers. See “Note 3 - Definitions” for details on our geographic aggregations and other metrics.
+Note: Totals may differ due to rounding.
+12
+Schedule D
+Brown-Forman Corporation
+Supplemental Information (Unaudited) — Estimated Net Change in Distributor Inventories^
+Six Months Ended October 31, 2026
+Estimated Net Change in Distributor Inventories^ vs. Prior-Year Period
+Geographic Area^ - Net Sales
+United States | (2%)
+Developed International | —%
+Emerging | 1%
+Travel Retail | —%
+Non-branded and bulk | —%
+Product category / brand family / brand^
+Whiskey | —%
+JDTW | 3%
+JDTH | 2%
+Gentleman Jack | (1%)
+JDTA | (1%)
+JDTF | (1%)
+Woodford Reserve | (5%)
+Old Forester | (9%)
+Rest of Whiskey | (16%)
+Ready-to-Drink | —%
+JD RTD/RTP | —%
+New Mix | (1%)
+Tequila | (3%)
+el Jimador | —%
+Herradura | (6%)
+Rest of Portfolio | (2%)
+Non-branded and bulk | —%
+Statement of Operations Line Items
+Net Sales | (1%)
+Cost of Sales | —%
+Gross Profit | (1%)
+Operating Income | (2%)
+^See “Note 3 - Definitions” for details on our geographic aggregations, brand aggregations, and other metrics.
+A positive difference is interpreted as a net increase in distributors’ inventories; whereas, a negative difference is interpreted as a net decrease in distributors’ inventories.
+Note: Totals may differ due to rounding.
+13
+Schedule E
+Brown-Forman Corporation
+Supplemental Free Cash Flow Information (Unaudited)
+For the Six Months Ended October 31, 2025 and 2026
+(Dollars in millions)
+2025 | 2026
+Cash provided by operating activities | $ | 292 | $ | 335
+Additions to property, plant, and equipment | (56) | (24)
+Free cash flow* | 236 | 311
+*See “Note 2 - Non-GAAP Financial Measures” for details on our use of Non-GAAP financial measures, how these measures are calculated, and the reasons why we believe this information is useful to readers.
+Note: Totals may differ due to rounding.
+14
+Note 1 - All related commentary and percentage growth rates are on a reported basis and compared to the same prior-year periods, unless otherwise noted.
+Note 2 - Non-GAAP Financial Measures
+Use of Non-GAAP Financial Information. We report our financial results in accordance with GAAP. Additionally, we use some financial measures in this press release that are not measures of financial performance under GAAP. These non-GAAP measures, defined below, should be viewed as supplements to (not substitutes for) our results of operations and other measures reported under GAAP. Other companies may define or calculate these non-GAAP measures differently. Reconciliations of these non-GAAP measures to the most closely comparable GAAP measures are presented on Schedules A, B, C, and E of this press release.
+“Organic change” in measures of statements of operations. We present changes in certain measures, or line items, of the statements of operations that are adjusted to an “organic” basis. We use “organic change” for the following measures: (a) organic net sales; (b) organic cost of sales; (c) organic gross profit; (d) organic advertising expenses; (e) organic SG&A expenses; (f) organic other expense (income), net; (g) organic operating expenses* and (h) organic operating income. To calculate these measures, we adjust, as applicable, for (1) acquisitions and divestitures, (2) other items, and (3) foreign exchange. We explain these adjustments below.
+•“Acquisitions and divestitures.” This adjustment removes (a) the gain or loss recognized on the sale of divested brands and certain assets, (b) any non-recurring effects related to our acquisitions and divestitures (e.g., transaction, transition, and integration costs), (c) the effects of operating activity related to acquired and divested brands, including certain divested agency brands, for periods not comparable year over year (non-comparable periods), and (d) fair value changes to contingent consideration liabilities. Excluding non-comparable periods allows us to include the effects of acquired and divested brands only to the extent that results are comparable year over year. For the first half of fiscal 2027, we had the following acquisitions and divestitures adjustments:
+During fiscal 2023, we acquired the Gin Mare brand. The purchase price consisted of cash paid at the acquisition date plus contingent consideration that is payable in cash upon exercise by the sellers no later than July 2027. This adjustment removes the fair value impact from our other expense (income), net and operating income for the first half of fiscal 2026 and fiscal 2027.
+During the first quarter of fiscal 2026, we ended our Korbel relationship. This adjustment removes the net sales, cost of sales, operating expenses, and operating income for the non-comparable period, which is activity from May through June of fiscal 2026.
+•“Other items.” Other items include the additional items outlined below.
+“Restructuring initiative.” During the first half of fiscal 2026, we incurred $16 million in restructuring and other charges associated with the restructuring initiative and completed the sale of the Brown-Forman Cooperage facility and related assets. The actions associated with this initiative were substantially completed during fiscal 2026. This adjustment removes the restructuring initiative impact from our operating expenses and operating income for the first half of fiscal 2026.
+“Substitution drawback claims.” During the first quarter of fiscal 2026, we recognized a net benefit of $18 million related to the collection of substitution drawback claims filed with the U.S. Government between fiscal 2016 and 2019. As of the end of the first quarter of fiscal 2026, all claims had been collected. This adjustment removes the benefit from our other expense (income), net and operating income.
+“Jack Daniel’s Country Cocktails business model change (JDCC transition).” During fiscal 2026, we agreed to conclude our relationship with Pabst Brewing Company for flavored malt beverages within the United States. We began transitioning the management of JDCC’s supply, sales, marketing, and distribution in the first quarter of fiscal 2027. This adjustment removes the non-comparable operating activity related to JDCC products for the first half of fiscal 2026 and fiscal 2027.
+•“Foreign exchange.” We calculate the percentage change in certain line items of the statements of operations in accordance with GAAP and adjust to exclude the cost or benefit of currency fluctuations. Adjusting for foreign
+*Operating expenses include advertising expenses, SG&A expenses, restructuring and other charges, and other expense (income), net.
+15
+exchange allows us to understand our business on a constant-dollar basis, as fluctuations in exchange rates can distort the organic trend both positively and negatively. (In this press release, “dollar” means the U.S. dollar unless stated otherwise.) To eliminate the effect of foreign exchange fluctuations when comparing across periods, we translate current-year results at prior-year rates and remove transactional and hedging foreign exchange gains and losses from current- and prior-year periods.
+We use the non-GAAP measure “organic change,” along with other metrics, to: (a) understand our performance from period to period on a consistent basis; (b) compare our performance to that of our competitors; (c) calculate components of management incentive compensation; (d) plan and forecast; and (e) communicate our financial performance to the Board of Directors, stockholders, and investment community. We have consistently applied the adjustments within our reconciliations in arriving at each non-GAAP measure. We believe these non-GAAP measures are useful to readers and investors because they enhance the understanding of our historical financial performance and comparability between periods. When we provide guidance for organic change in certain measures of the statements of operations we do not provide guidance for the corresponding GAAP change, as the GAAP measure will include items that are difficult to quantify or predict with reasonable certainty, such as foreign exchange, which could have a significant impact to our GAAP income statement measures.
+In addition to the non-GAAP financial measures presented, we believe that our results are affected by changes in distributor inventories, particularly in our largest market, the United States, where the spirits industry is subject to regulations that essentially mandate a so-called “three-tier system,” with a value chain that includes suppliers, distributors, and retailers. Accordingly, we also provide information concerning estimated fluctuations in distributor inventories. We believe such information is useful in understanding our performance and trends as it provides relevant information regarding customers’ demand for our products. See Schedule D of this press release.
+“Free cash flow.” Free cash flow is a liquidity measure that represents cash provided by operating activities less additions to property, plant, and equipment. In Schedule E, we provide this calculation for the relevant periods. We believe this non-GAAP measure provides useful information to investors about the amount of cash generated from our business operations. We use free cash flow primarily to meet current obligations, make appropriate capital and strategic investments, and return cash to our stockholders through regular dividends and, from time to time, through share repurchases and special dividends. Free cash flow is not a measure of cash available for discretionary expenditures since we have certain non-discretionary obligations, such as debt service, that are not deducted from this measure. Free cash flow should be considered in addition to, rather than as a substitute for, cash provided by operating activities reported under GAAP.
+16
+Note 3 - Definitions
+The following definitions include aggregations and other metrics used throughout this release.
+Term | Definition
+Geographic Aggregations | Aggregated markets as defined by the International Monetary Fund (IMF)
+Developed International | Markets that are “advanced economies” as defined by the IMF, excluding the United States. Our top developed international markets for the fiscal year ended April 30, 2026 were Germany, Australia, the United Kingdom, France, and Spain. This aggregation represents our net sales of branded products to these markets.
+Spain | Includes Spain and certain other surrounding territories.
+Emerging | Markets that are “emerging and developing economies” as defined by the IMF. Our top emerging markets for the fiscal year ended April 30, 2026 were Mexico, Poland, Brazil, and Türkiye. This aggregation represents our net sales of branded products to these markets.
+Brazil | Includes Brazil, Paraguay, Uruguay, and certain other surrounding territories.
+Travel Retail | Represents our net sales of branded products to global duty-free customers, other travel retail customers, and the U.S. military, regardless of customer location.
+Non-branded and bulk | Includes net sales of used barrels, contract bottling services, and non-branded bulk whiskey, regardless of customer location.
+Brand Aggregations | Aggregated brands by product category
+Whiskey | Includes all whiskey spirits and whiskey-based flavored liqueurs. The brands included in this category are the Jack Daniel’s family of brands (excluding the “Ready-to-Drink” products defined below), the Woodford Reserve family of brands (Woodford Reserve), the Old Forester family of brands (Old Forester), The Glendronach, Benriach, Glenglassaugh, and Slane Irish Whiskey.
+American whiskey | Includes the Jack Daniel’s family of brands (excluding the “Ready-to-Drink” products defined below), Woodford Reserve, and Old Forester.
+Super-premium American whiskey | Includes Woodford Reserve, Gentleman Jack, and other super-premium Jack Daniel’s expressions.
+Ready-to-Drink | Includes the Jack Daniel’s ready-to-drink (RTD) and ready-to-pour (RTP) products, New Mix, and other RTD/RTP products.
+Jack Daniel’s RTD/RTP (JD RTD/RTP) | Includes all RTD line extensions of Jack Daniel’s, such as Jack Daniel’s & Coca-Cola RTD, Jack Daniel’s & Cola, Jack Daniel’s Double Jack, Jack Daniel’s Country Cocktails (JDCC), and other malt- and spirit-based Jack Daniel’s RTDs, along with Jack Daniel’s Winter Jack RTP.
+Jack Daniel’s & Coca-Cola RTD | Includes all Jack Daniel’s & Coca-Cola RTD products and Jack Daniel’s bulk whiskey shipments for the production of these products.
+Tequila | Includes el Jimador, the Herradura family of brands (Herradura), and other tequilas.
+Rest of Portfolio | Includes Diplomático, Gin Mare, Chambord, other agency brands (brands we do not own, but sell in certain markets), Korbel California Champagnes and Korbel Brandy (the Korbel relationship ended on June 30, 2025), and Fords Gin.
+Non-branded and bulk | Includes net sales of used barrels, contract bottling services, and non-branded bulk whiskey.
+Jack Daniel’s family of brands | Includes Jack Daniel’s Tennessee Whiskey (JDTW), JD RTD/RTP, Jack Daniel’s Tennessee Honey (JDTH), Gentleman Jack, Jack Daniel’s Tennessee Apple (JDTA), Jack Daniel’s Tennessee Blackberry (JDTB), Jack Daniel’s Tennessee Fire (JDTF), Jack Daniel’s Single Barrel Collection (JDSB), Jack Daniel’s Bonded Series, Jack Daniel’s Sinatra Select, Jack Daniel’s 10-Year-Old Tennessee Whiskey, Jack Daniel’s American Single Malt, Jack Daniel’s 14-Year-Old Tennessee Whiskey, Jack Daniel’s 12-Year-Old Tennessee Whiskey, and other Jack Daniel’s expressions.
+17
+Term | Definition
+Other Metrics
+Shipments | We generally record revenues when we ship or deliver our products to our customers. In this report, unless otherwise specified, we refer to shipments when discussing volume. Volume is measured on a nine-liter equivalent unit basis (9-Liter cases).
+Depletions | This metric is commonly used in the beverage alcohol industry to describe volume. Depending on the context, depletions usually means either (a) where Brown-Forman is the distributor, shipments directly to retail or wholesale customers or (b) where Brown-Forman is not the distributor, shipments from distributor customers to retailers and wholesalers. We believe that depletions measure volume in a way that more closely reflects consumer demand than our shipments to distributor customers do.
+Consumer takeaway | When discussing trends in the market, we refer to consumer takeaway, a term commonly used in the beverage alcohol industry that refers to the purchase of product by consumers from retail outlets, including products purchased through e-commerce channels, as measured by volume or retail sales value. This information is provided by outside parties, such as Nielsen and the National Alcohol Beverage Control Association (NABCA). Our estimates of market share or changes in market share are derived from consumer takeaway data using the retail sales value metric. We believe consumer takeaway is a leading indicator of consumer demand trends.
+Estimated net change in distributor inventories | We generally recognize revenue when our products are shipped or delivered to customers. In the United States and certain other markets, our customers are distributors that sell downstream to retailers and consumers. We believe that our distributors’ downstream sales more closely reflect actual consumer demand than do our shipments to distributors. Our shipments increase distributors’ inventories, while distributors’ depletions (as described above) reduce their inventories. Therefore, it is possible that our shipments do not coincide with distributors’ downstream depletions and merely reflect changes in distributors’ inventories. Because changes in distributors’ inventories could affect our trends, we believe it is useful for investors to understand those changes in the context of our operating results. We perform the following calculation to determine the “estimated net change in distributor inventories”: •For both the current-year period and the comparable prior-year period, we calculate a “depletion-based” amount by (a) dividing the organic dollar amount (e.g., organic net sales) by the corresponding shipment volumes to arrive at a shipment per case amount, and (b) multiplying the resulting shipment per case amount by the corresponding depletion volumes. We subtract the year-over-year percentage change of the “depletion-based” amount from the year-over-year percentage change of the organic amount to calculate the “estimated net change in distributor inventories.” •A positive difference is interpreted as a net increase in distributors’ inventories, which implies that organic trends could decrease as distributors reduce inventories; whereas, a negative difference is interpreted as a net decrease in distributors’ inventories, which implies that organic trends could increase as distributors rebuild inventories.
+Terms and Abbreviations
+Korbel relationship | During the first quarter of fiscal 2026, we ended our sales, marketing, and distribution relationship with Korbel Champagne Cellars, effective June 30, 2025.
+SG&A | Selling, general, and administrative
+GAAP | Accounting principles generally accepted in the United States
+Restructuring initiative | During the third quarter of fiscal 2025, our Board of Directors approved a plan to reduce our structural cost base and realign resources toward future sources of growth. This included reducing our workforce by approximately 12% and closing the Louisville-based Brown-Forman Cooperage. We also offered a special, one-time early retirement benefit to qualifying U.S. employees.
+18
