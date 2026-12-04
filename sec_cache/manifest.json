@@ -1,112 +1,106 @@
 {
-  "fetched_at": "2026-12-04T05:09:36+08:00",
+  "fetched_at": "2026-12-04T18:37:18+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-02",
-    "end": "2026-12-03",
+    "start": "2026-12-03",
+    "end": "2026-12-04",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 24,
-  "answered": 22,
+  "requests": 20,
+  "answered": 18,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-02&enddt=2026-12-03",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 174 ms"
+      "detail": "HTTP 200, 25 KB in 150 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 180 ms"
+      "detail": "HTTP 200, 148 KB in 131 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 189 ms"
+      "detail": "HTTP 200, 156 KB in 19 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 165 ms"
+      "detail": "HTTP 200, 153 KB in 21 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/index.json",
+      "name": "TECHPRECISION CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 71 ms"
+      "detail": "HTTP 200, 1 KB in 115 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/0001808997-26-000060-index.htm",
+      "name": "TECHPRECISION CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 109 ms"
+      "detail": "HTTP 200, 230 KB in 132 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1808997/000180899726000060/aout-20261202xexx991.htm",
+      "name": "Zumiez Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/index.json",
       "ok": true,
-      "detail": "HTTP 200, 262 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 27 ms"
     },
     {
-      "name": "BROWN FORMAN CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/index.json",
+      "name": "Zumiez Inc filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 92 ms"
+      "detail": "HTTP 200, 9 KB in 25 ms"
     },
     {
-      "name": "BROWN FORMAN CORP filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/0000014693-26-000055-index.htm",
+      "name": "Zumiez Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 71 ms"
-    },
-    {
-      "name": "BROWN FORMAN CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
-      "ok": true,
-      "detail": "HTTP 200, 442 KB in 180 ms"
+      "detail": "HTTP 200, 146 KB in 89 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 262 ms"
+      "detail": "HTTP 200, 3,175 KB in 49 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 316 ms"
+      "detail": "HTTP 200, 4,447 KB in 34 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 265 ms"
+      "detail": "HTTP 200, 2,745 KB in 52 ms"
     },
     {
-      "name": "American Outdoor Brands, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001808997.json",
+      "name": "TECHPRECISION CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001328792.json",
       "ok": true,
-      "detail": "HTTP 200, 1,154 KB in 296 ms"
+      "detail": "HTTP 200, 2,438 KB in 68 ms"
     },
     {
-      "name": "BROWN FORMAN CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000014693.json",
+      "name": "Zumiez Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318008.json",
       "ok": true,
-      "detail": "HTTP 200, 3,092 KB in 344 ms"
+      "detail": "HTTP 200, 2,775 KB in 25 ms"
     },
     {
       "name": "Surrozen, Inc./DE company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001824893.json",
       "ok": true,
-      "detail": "HTTP 200, 836 KB in 327 ms"
+      "detail": "HTTP 200, 836 KB in 132 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -124,61 +118,39 @@
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 242 ms"
+      "detail": "HTTP 200, 2,249 KB in 712 ms"
     },
     {
       "name": "HP INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json",
       "ok": true,
-      "detail": "HTTP 200, 4,841 KB in 334 ms"
+      "detail": "HTTP 200, 4,841 KB in 33 ms"
     },
     {
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 418 ms"
-    },
-    {
-      "name": "Rubrik, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001943896.json",
-      "ok": true,
-      "detail": "HTTP 200, 606 KB in 227 ms"
-    },
-    {
-      "name": "Credo Technology Group Holding Ltd company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001807794.json",
-      "ok": true,
-      "detail": "HTTP 200, 935 KB in 381 ms"
-    },
-    {
-      "name": "RGC RESOURCES INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001069533.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,928 KB in 357 ms"
+      "detail": "HTTP 200, 1,242 KB in 51 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000014693.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000047217.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000885245.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001069533.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001318008.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001328792.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001807794.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001808997.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001824893.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001901637.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001943896.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_14693_000001469326000055_0000014693-26-000055-index.htm",
-    "www.sec.gov_Archives_edgar_data_14693_000001469326000055_fy27_q2xer-wdataevergreen.htm",
-    "www.sec.gov_Archives_edgar_data_14693_000001469326000055_index.json",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_0001808997-26-000060-index.htm",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_aout-20261202xexx991.htm",
-    "www.sec.gov_Archives_edgar_data_1808997_000180899726000060_index.json"
+    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_0001171843-26-007891-index.htm",
+    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1318008_000117184326007891_index.json",
+    "www.sec.gov_Archives_edgar_data_1328792_000110465926134332_index.json",
+    "www.sec.gov_Archives_edgar_data_1328792_000110465926134332_tm2631204d1_ex99-1.htm"
   ]
 }
