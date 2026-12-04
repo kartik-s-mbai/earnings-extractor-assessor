@@ -2184,5 +2184,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/fy27_q2xer-wdataevergreen.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/14693/000001469326000055/0000014693-26-000055-index.htm",
     "saved_at": "2026-12-04T06:08:14+08:00"
+  },
+  {
+    "cik": "1328792",
+    "company": "TECHPRECISION CORP",
+    "accession": "0001104659-26-134332",
+    "release_date": "2026-12-03",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 8.029,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 8,029"
+      },
+      "operating_income": {
+        "value": -0.855,
+        "unit": "USD millions",
+        "quote": "(Loss) income from operations | (855"
+      },
+      "net_income": {
+        "value": -0.959,
+        "unit": "USD millions",
+        "quote": "Net (loss) income | $ | (959"
+      },
+      "diluted_eps": {
+        "value": -0.09,
+        "unit": "USD per share",
+        "quote": "Net (loss) income per share – diluted | $ | (0.09"
+      }
+    },
+    "guidance": {
+      "text": "The company revised its full-year fiscal 2027 guidance to revenue of $34.0 million to $35.0 million and EBITDA of $1.8 million to $2.2 million.",
+      "quote": "we are revising our full year fiscal 2027 guidance to revenue of $34.0M to $35.0M and EBITDA of $1.8M to $2.2M"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says second-quarter results fell short of expectations, with revenue 12% lower and gross profit 62% lower than a year ago.",
+        "quote": "The second quarter of fiscal year 2027 results fell short of expectations as consolidated revenue was $8.0 million or 12% lower than the same period a year ago. Consolidated gross profit was $0.9 million or 62% lower than the same period a year ago."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says Ranor revenue rose 23% on strong demand for submarine components.",
+        "quote": "Our Ranor segment continues to execute on strong demand for submarine components as revenue increased by 23%"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says Stadco throughput lagged because of a stop-work order, first article projects and late customer-furnished materials.",
+        "quote": "However, manufacturing throughput at our Stadco segment was lagging; main causes are with one specific customer issuing a stop work on a classified project, certain first article projects, and revenue delay caused by late customer furnished materials"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company targets double-digit growth in revenue and EBITDA in the second half of the year.",
+        "quote": "In the second half of the year, we are targeting double-digit growth in revenue and EBITDA"
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CEO says results fell short of expectations and the guidance is revised, while pointing to Ranor demand and a strong backlog."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1328792-0001104659-26-134332.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/tm2631204d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1328792/000110465926134332/0001104659-26-134332-index.htm",
+    "saved_at": "2026-12-05T06:07:54+08:00"
+  },
+  {
+    "cik": "1318008",
+    "company": "Zumiez Inc",
+    "accession": "0001171843-26-007891",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 223.155,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 223,155"
+      },
+      "operating_income": {
+        "value": 5.825,
+        "unit": "USD millions",
+        "quote": "Operating profit | 5,825"
+      },
+      "net_income": {
+        "value": 3.983,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 3,983"
+      },
+      "diluted_eps": {
+        "value": 0.27,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 0.27"
+      }
+    },
+    "guidance": {
+      "text": "For the quarter ending 30 January 2027, net sales are projected at $253 million to $259 million and earnings per share at $0.60 to $0.75.",
+      "quote": "Net sales are projected to be in the range of $253 to $259 million. Earnings per share are expected to be between $0.60 and $0.75."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the US business took a step back this year, with lower traffic tied to softness in footwear and apparel.",
+        "quote": "our U.S. business took a step back this year as we experienced lower traffic levels tied to ongoing softness in footwear and softer apparel trends"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the company is adding newness to assortments and improving marketing and sales tactics.",
+        "quote": "We are moving quickly in response to our recent domestic performance to positively impact the customer experience by infusing our assortments with more newness and on trend styles and enhancing our marketing and sales tactics."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says the US promotional environment remains elevated, while the full-price model is gaining traction in Canada, Europe and Australia.",
+        "quote": "While the domestic promotional environment remains elevated, our full price selling model is gaining further traction in Canada, Europe, and Australia."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says he is confident the company is well positioned to weather the current headwinds.",
+        "quote": "I am confident that we are well positioned to weather the current headwinds and continue investing in the people and strategies that fuel long-term growth and increased shareholder value."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO admits a weaker US business and headwinds but stresses quick action, international traction and a strong balance sheet."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1318008-0001171843-26-007891.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1318008/000117184326007891/0001171843-26-007891-index.htm",
+    "saved_at": "2026-12-05T06:07:54+08:00"
   }
 ]
