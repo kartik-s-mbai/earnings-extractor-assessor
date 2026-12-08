@@ -2360,5 +2360,115 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
     "saved_at": "2026-12-06T06:08:16+08:00"
+  },
+  {
+    "cik": "1002590",
+    "company": "STAR GROUP, L.P.",
+    "accession": "0001171843-26-007941",
+    "release_date": "2026-12-07",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.503,
+        "unit": "USD millions",
+        "quote": "Total sales | 293,503"
+      },
+      "operating_income": {
+        "value": -2.682,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | (2,682"
+      },
+      "net_income": {
+        "value": -3.352,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | (3,352"
+      },
+      "diluted_eps": {
+        "value": -0.1,
+        "unit": "USD per share",
+        "quote": "Basic and diluted income (loss) per Limited Partner Unit: | $ | (0.10"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company closed fiscal 2026 with strong financial performance.",
+        "quote": "We closed out fiscal 2026 with strong financial performance, while also taking steps we believe will firmly position the Company going forward"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says heating oil and propane volume rose 2.7 percent and Adjusted EBITDA rose nearly 12 percent, to over $152 million.",
+        "quote": "With home heating oil and propane volume up 2.7 percent – and Adjusted EBITDA rising nearly 12 percent, to over $152 million – we benefited from the colder temperatures experienced this past heating season"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "After the year end, in November, the company bought a propane business for about $5.1 million.",
+        "quote": "Subsequent to the end of the fiscal year, in November, we acquired a propane entity for approximately $5.1 million"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO believes the company can take further steps to improve its operating outlook and results.",
+        "quote": "We are pleased with what we’ve accomplished so far but look forward to the year ahead and believe the Company can take further steps to improve its operating outlook and overall results."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong financial performance for fiscal 2026 and looks forward to further improvement."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1002590-0001171843-26-007941.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
+    "saved_at": "2026-12-09T06:08:01+08:00"
+  },
+  {
+    "cik": "1838406",
+    "company": "BKV Corp",
+    "accession": "0001104659-26-135008",
+    "release_date": "2026-12-07",
+    "period_end": "2026-12-07",
+    "period_label": "acquisition announcement of 7 December 2026, no quarter given",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "BKV has agreed to buy Eagle Ford assets from SM Energy for $2 billion, with closing expected in the first quarter of 2027.",
+        "quote": "to acquire certain Eagle Ford assets from SM Energy Company (NYSE: SM) for $2 billion, subject to customary purchase price adjustments"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The acquisition is expected to bring 2027 pro forma net production to about 1.3 Bcfe/d.",
+        "quote": "the acquisition is expected to bring 2027E pro forma net production to approximately 1.3 Bcfe/d"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO expects the acquisition to increase cash flow and add capacity to fund the power business.",
+        "quote": "The acquisition gives us a strong position in the basin and is expected to increase cash flow, providing additional capacity to fund growth in our power business."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the acquisition a significant step and expects it to increase cash flow."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1838406-0001104659-26-135008.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/0001104659-26-135008-index.htm",
+    "saved_at": "2026-12-09T06:08:01+08:00"
   }
 ]
