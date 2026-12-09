@@ -2470,5 +2470,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/0001104659-26-135008-index.htm",
     "saved_at": "2026-12-09T06:08:01+08:00"
+  },
+  {
+    "cik": "863894",
+    "company": "VERU INC.",
+    "accession": "0001437749-26-039143",
+    "release_date": "2026-12-08",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the Phase 2b PLATEAU study was over-enrolled, reaching 239 patients against a target 39 lower.",
+        "quote": "We expeditiously over enrolled our Phase 2b PLATEAU clinical study, exceeding our targeted enrollment by 39 patients to a total of 239 patients."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says interim PLATEAU results are expected in the first quarter of calendar 2027 and final topline data in the fourth quarter of 2027.",
+        "quote": "we are on track to report the Phase 2b PLATEAU clinical study interim analysis results in the first quarter of calendar year 2027, with final topline clinical data expected in the fourth quarter of calendar year 2027."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says a preIND meeting with the FDA on sabizabulin in pancreatic cancer is scheduled for this month.",
+        "quote": "The sabizabulin preIND meeting with FDA is scheduled for this month to provide regulatory clarity regarding a planned clinical study in RASONQUE resistant pancreatic cancer."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of significant progress, encouraging findings and being on track, and mentions no setback."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/863894-0001437749-26-039143.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
+    "saved_at": "2026-12-10T06:07:29+08:00"
+  },
+  {
+    "cik": "1368622",
+    "company": "AeroVironment Inc",
+    "accession": "0001104659-26-135575",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 549.47,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 395,242 | $ | 154,228 | $ | 549,470"
+      },
+      "operating_income": {
+        "value": 7.145,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 7,145"
+      },
+      "net_income": {
+        "value": 12.827,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 12,827"
+      },
+      "diluted_eps": {
+        "value": 0.25,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.25"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027 the company now expects revenue of between $2.175 billion and $2.275 billion.",
+      "quote": "For fiscal year 2027, the Company now expects revenue of between $2.175 billion and $2.275 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered record second-quarter revenue and funded backlog.",
+        "quote": "AV delivered record second-quarter revenue and funded backlog, secured significant domestic and international awards and returned Space, Cyber and Directed Energy to positive adjusted EBITDA"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the results and better visibility into the second half led the company to raise its fiscal 2027 guidance on all metrics.",
+        "quote": "Our results, together with greater visibility into the second half, give us confidence to raise our fiscal 2027 guidance across all metrics."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the company is expanding manufacturing capacity and strengthening its supply chain to meet demand.",
+        "quote": "We are focused on executing on our customer commitments, expanding our manufacturing capacity and strengthening our supply chain to fulfill demand from recent wins and future awards."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of record revenue and backlog, strong demand and confidence to raise guidance, and names no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1368622-0001104659-26-135575.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
+    "saved_at": "2026-12-10T06:07:29+08:00"
   }
 ]
