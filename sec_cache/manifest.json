@@ -1,106 +1,106 @@
 {
-  "fetched_at": "2026-12-08T15:16:10+08:00",
+  "fetched_at": "2026-12-09T13:37:33+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-06",
-    "end": "2026-12-08",
+    "start": "2026-12-08",
+    "end": "2026-12-09",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 17,
+  "requests": 22,
+  "answered": 19,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-06&enddt=2026-12-08",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-08&enddt=2026-12-09",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 107 ms"
+      "detail": "HTTP 200, 21 KB in 439 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 99 ms"
+      "detail": "HTTP 200, 148 KB in 177 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 57 ms"
+      "detail": "HTTP 200, 156 KB in 222 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 52 ms"
+      "detail": "HTTP 200, 153 KB in 179 ms"
     },
     {
-      "name": "STAR GROUP, L.P. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/index.json",
+      "name": "VERU INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 124 ms"
+      "detail": "HTTP 200, 1 KB in 61 ms"
     },
     {
-      "name": "STAR GROUP, L.P. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/0001171843-26-007941-index.htm",
+      "name": "VERU INC. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/0001437749-26-039143-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 111 ms"
+      "detail": "HTTP 200, 10 KB in 79 ms"
     },
     {
-      "name": "STAR GROUP, L.P. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1002590/000117184326007941/exh_991.htm",
+      "name": "VERU INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/863894/000143774926039143/ex_1016689.htm",
       "ok": true,
-      "detail": "HTTP 200, 133 KB in 111 ms"
+      "detail": "HTTP 200, 147 KB in 58 ms"
     },
     {
-      "name": "BKV Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/index.json",
+      "name": "AeroVironment Inc filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/index.json",
       "ok": true,
-      "detail": "HTTP 200, 3 KB in 100 ms"
+      "detail": "HTTP 200, 4 KB in 49 ms"
     },
     {
-      "name": "BKV Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1838406/000110465926135008/tm2630122d2_ex99-1.htm",
+      "name": "AeroVironment Inc press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
       "ok": true,
-      "detail": "HTTP 200, 19 KB in 108 ms"
+      "detail": "HTTP 200, 560 KB in 74 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 123 ms"
+      "detail": "HTTP 200, 3,175 KB in 374 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 158 ms"
+      "detail": "HTTP 200, 4,447 KB in 403 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 88 ms"
+      "detail": "HTTP 200, 2,745 KB in 271 ms"
     },
     {
-      "name": "STAR GROUP, L.P. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
+      "name": "VERU INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000863894.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 147 ms"
+      "detail": "HTTP 200, 2,712 KB in 293 ms"
     },
     {
-      "name": "BKV Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
+      "name": "AeroVironment Inc company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001368622.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 83 ms"
+      "detail": "HTTP 200, 3,126 KB in 425 ms"
     },
     {
       "name": "Surrozen, Inc./DE company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001824893.json",
       "ok": true,
-      "detail": "HTTP 200, 836 KB in 268 ms"
+      "detail": "HTTP 200, 836 KB in 278 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -118,26 +118,40 @@
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 184 ms"
+      "detail": "HTTP 200, 2,249 KB in 237 ms"
     },
     {
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 154 ms"
+      "detail": "HTTP 200, 1,242 KB in 520 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000710752.json",
       "ok": false,
       "detail": "HTTP 404 from data.sec.gov: the address was not found"
+    },
+    {
+      "name": "STAR GROUP, L.P. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,623 KB in 529 ms"
+    },
+    {
+      "name": "BKV Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
+      "ok": true,
+      "detail": "HTTP 200, 709 KB in 281 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000863894.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000885245.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001368622.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001824893.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
@@ -146,10 +160,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_0001171843-26-007941-index.htm",
-    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_exh_991.htm",
-    "www.sec.gov_Archives_edgar_data_1002590_000117184326007941_index.json",
-    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_index.json",
-    "www.sec.gov_Archives_edgar_data_1838406_000110465926135008_tm2630122d2_ex99-1.htm"
+    "www.sec.gov_Archives_edgar_data_1368622_000110465926135575_avav-ex99d1.htm",
+    "www.sec.gov_Archives_edgar_data_1368622_000110465926135575_index.json",
+    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_0001437749-26-039143-index.htm",
+    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_ex_1016689.htm",
+    "www.sec.gov_Archives_edgar_data_863894_000143774926039143_index.json"
   ]
 }
