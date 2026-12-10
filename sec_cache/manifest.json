@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T17:27:36+08:00",
+  "fetched_at": "2026-12-10T17:56:38+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,85 +16,85 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-09&enddt=2026-12-10",
       "ok": true,
-      "detail": "HTTP 200, 16 KB in 174 ms"
+      "detail": "HTTP 200, 16 KB in 480 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 98 ms"
+      "detail": "HTTP 200, 148 KB in 132 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 85 ms"
+      "detail": "HTTP 200, 156 KB in 49 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 73 ms"
+      "detail": "HTTP 200, 153 KB in 23 ms"
     },
     {
       "name": "SIFCO INDUSTRIES INC filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 209 ms"
+      "detail": "HTTP 200, 1 KB in 275 ms"
     },
     {
       "name": "SIFCO INDUSTRIES INC press release",
       "url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
       "ok": true,
-      "detail": "HTTP 200, 123 KB in 54 ms"
+      "detail": "HTTP 200, 123 KB in 177 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 38 ms"
+      "detail": "HTTP 200, 1 KB in 84 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ filing index page",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 42 ms"
+      "detail": "HTTP 200, 10 KB in 54 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ press release",
       "url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
       "ok": true,
-      "detail": "HTTP 200, 189 KB in 96 ms"
+      "detail": "HTTP 200, 189 KB in 110 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 125 ms"
+      "detail": "HTTP 200, 3,175 KB in 130 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 124 ms"
+      "detail": "HTTP 200, 4,447 KB in 63 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 125 ms"
+      "detail": "HTTP 200, 2,745 KB in 472 ms"
     },
     {
       "name": "SIFCO INDUSTRIES INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000090168.json",
       "ok": true,
-      "detail": "HTTP 200, 3,110 KB in 221 ms"
+      "detail": "HTTP 200, 3,110 KB in 47 ms"
     },
     {
       "name": "KEWAUNEE SCIENTIFIC CORP /DE/ company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000055529.json",
       "ok": true,
-      "detail": "HTTP 200, 2,670 KB in 271 ms"
+      "detail": "HTTP 200, 2,670 KB in 54 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -112,13 +112,13 @@
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 361 ms"
+      "detail": "HTTP 200, 2,249 KB in 245 ms"
     },
     {
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 115 ms"
+      "detail": "HTTP 200, 1,242 KB in 140 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -130,25 +130,25 @@
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 116 ms"
+      "detail": "HTTP 200, 2,623 KB in 32 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 194 ms"
+      "detail": "HTTP 200, 709 KB in 27 ms"
     },
     {
       "name": "VERU INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000863894.json",
       "ok": true,
-      "detail": "HTTP 200, 2,752 KB in 216 ms"
+      "detail": "HTTP 200, 2,752 KB in 69 ms"
     },
     {
       "name": "AeroVironment Inc company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001368622.json",
       "ok": true,
-      "detail": "HTTP 200, 3,183 KB in 121 ms"
+      "detail": "HTTP 200, 3,183 KB in 592 ms"
     }
   ],
   "files": [
