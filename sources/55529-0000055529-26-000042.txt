@@ -1,0 +1,142 @@
+Company: KEWAUNEE SCIENTIFIC CORP /DE/ (CIK 55529)
+Accession: 0000055529-26-000042
+Results released: 2026-12-09
+Press release: https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm
+Filing: https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm
+Saved: 2026-12-11T06:10:40+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 prfy27q2earningsrelease.htm EX-99.1
+Kewaunee Scientific Reports
+Results for Second Quarter of Fiscal Year 2027
+Exchange: NASDAQ (KEQU) Contact: Donald T. Gardner III
+704/871-3274
+STATESVILLE, N.C. December 9, 2026 – PRNewswire / Kewaunee Scientific Corporation (NASDAQ: KEQU) (the "Company") today announced results for its second quarter ended October 31, 2026.
+Fiscal Year 2027 Second Quarter Highlights:
+•Kewaunee entered into an agreement to acquire Nycom, Inc. ("Nycom"), a longstanding partner whose design and project delivery expertise is central to the Company's expansion across North America. The transaction is subject to certain closing conditions and is expected to close in the fourth quarter of fiscal 2027. Additional details are available in the Company's November 2, 2026, press release and on the Investor Relations page of the Company's website.
+•After 41 years with NuAire, Bill Peters will retire as President of NuAire at year-end, marking a significant transition for the business his family founded and built together over the past six decades. Bill's leadership has been instrumental in NuAire's success, and his contributions have established a strong foundation upon which the business will continue to build. In anticipation of his retirement, the Company welcomed Jon O'Leary as President of the Lab Products Group to provide dedicated leadership and position the group to advance its growth strategy while maintaining the expertise and quality of both products and service that have continuously positioned its brands as leaders in the market.
+•Backlog increased to $186.8 million on October 31, 2026, an increase of 12.6% from $165.9 million on April 30, 2026.
+Kewaunee's Growth Strategy
+Kewaunee continues to execute its strategy to build a stronger, more diversified, and vertically integrated global laboratory solutions business. The Company is investing in its product portfolio and manufacturing capabilities while expanding its market reach and strengthening its ability to serve customers. The recently announced agreement to acquire Nycom represents an important step in establishing a North American distribution and project delivery platform, complementing Kewaunee's established independent dealer network and positioning the Company closer to its customers. Internationally, the Company continues to leverage its established capabilities, strengthen its channel partnerships, and pursue growth opportunities across key markets. Together, these initiatives position Kewaunee to deliver more comprehensive solutions to its customers and create sustainable, long-term shareholder value.
+Within the Lab Products Group, the Company is focused on strengthening the connection between Kewaunee's technical capabilities and the evolving needs of its customers.
+CORPORATE OFFICES ● P. O. BOX 1842, STATESVILLE, NORTH CAROLINA 28687-1842 ● 2700 WEST FRONT STREET, STATESVILLE, NORTH CAROLINA 28677-2927
+PHONE 704-873-7202 ● FAX 704-873-1275
+"We have made significant progress over the past several years, putting Kewaunee in a stronger position to pursue the opportunities ahead," said Thomas D. Hull III, President and Chief Executive Officer of Kewaunee Scientific Corporation. "While current market conditions remain challenging to our near-term results, our positive long-term outlook is unchanged. Project bidding continues to be strong, however, delays in decision making due to ongoing geopolitical uncertainty continue. We are maintaining our focus on managing our cost structure and driving productivity through our operating actions while carefully allocating capital to opportunities that can strengthen our competitive position. We believe this disciplined approach will position us to deliver sustainable, profitable growth throughout the business cycle."
+Fiscal Year 2027 Second Quarter Results:
+Sales during the second quarter of fiscal year 2027 were $65,260,000, a decrease of 6.9% compared to sales of $70,096,000 from the prior year's second quarter. Pre-tax earnings for the quarter were $3,263,000 compared to $3,453,000 for the prior year quarter, a decrease of 5.5%. Net earnings were $2,235,000 compared to net earnings of $2,445,000 for the prior year quarter. EBITDA1 for the quarter was $5,100,000 compared to $5,790,000 for the prior year quarter. Diluted earnings per share were $0.76 compared to diluted earnings per share of $0.82 in the prior year quarter.
+During fiscal year 2026, the Company renamed its Domestic reportable segment to Lab Products Group ("LPG") to better align with the segment's expanded business activities, organizational structure, and strategic direction. This segment name change had no impact on the composition of the Company's reportable segments or on previously reported financial position, results of operations, cash flows, or segment operating results.
+Lab Products Group Segment - LPG sales for the quarter were $47,702,000, a decrease of 13.6% from sales of $55,224,000 in the prior year quarter. LPG segment net earnings were $2,539,000 compared to $3,597,000 in the prior year quarter. LPG segment EBITDA was $5,416,000 compared to $6,712,000 for the prior year quarter. LPG benefited in the current quarter from stronger demand in the life science and healthcare markets, disciplined cost management, and operating efficiencies, which partially offset the impact of lower manufacturing volumes and challenging education market conditions on segment profitability.
+International Segment - International sales for the quarter were $17,558,000, an increase of 18.1% from sales of $14,872,000 in the prior year quarter. International segment net earnings increased 50.5% to $965,000 from $641,000 in the prior year quarter; while segment EBITDA increased 63.6% to $1,407,000 from $860,000. The improvement in profitability was primarily driven by a favorable mix of higher-margin projects in India.
+Corporate Segment – Corporate segment pre-tax net loss was $1,917,000 for the quarter, as compared to a pre-tax net loss of $2,515,000 in the prior year quarter. Corporate segment EBITDA for the quarter remained relatively flat at ($1,723,000) compared to corporate segment EBITDA of ($1,782,000) for the prior year quarter. The improvement in pre-tax loss was primarily attributable to lower interest expense and higher interest income during the current quarter.
+The Company’s order backlog increased 12.6% to $186.8 million on October 31, 2026 from $165.9 million on April 30, 2026. Backlog was $192.9 million on October 31, 2025.
+Total cash on hand on October 31, 2026, was $14,318,000, as compared to $11,617,000 on April 30, 2026. Working capital was $57,720,000, as compared to $67,830,000 at the end of the second quarter last year and $57,046,000 on April 30, 2026.
+1 EBITDA is a non-GAAP financial measure. See the table below for a reconciliation of EBITDA and segment EBITDA to net earnings (loss), the most directly comparable GAAP measure.
+The Company had short-term debt of $7,002,000 as of October 31, 2026, as compared to $5,904,000 on April 30, 2026. Long-term debt was $37,900,000 on October 31, 2026, as compared to $40,851,000 on April 30, 2026. The building lease from the Company's December 2021 sale-leaseback transaction accounts for $25,297,000 of the long-term debt on October 31, 2026, and $25,765,000 of the long-term debt on April 30, 2026. Long-term debt, net of the sale-leaseback transaction, was $12,603,000 on October 31, 2026, as compared to $15,086,000 on April 30, 2026. The Company’s debt-to-equity ratio on October 31, 2026, was 0.56-to-1, as compared to 0.61-to-1 on April 30, 2026. The Company's debt-to-equity ratio, net of the sale-leaseback transaction, on October 31, 2026, was 0.23-to-1, as compared to 0.26-to-1 on April 30, 2026.
+EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA Reconciliation
+(Unaudited)
+($ in thousands)
+Quarter Ended October 31, 2025 | LPG | International | Corporate | Consolidated
+Net Earnings (Loss) | $ | 3,597 | $ | 641 | $ | (1,793) | $ | 2,445
+Add/(Less):
+Interest Expense | 311 | 10 | 740 | 1,061
+Interest Income | (2) | (180) | (29) | (211)
+Income Taxes | 1,347 | 290 | (722) | 915
+Depreciation and Amortization | 1,459 | 99 | 22 | 1,580
+EBITDA | $ | 6,712 | $ | 860 | $ | (1,782) | $ | 5,790
+Professional Fees2 | — | — | 350 | 350
+Adjusted EBITDA | $ | 6,712 | $ | 860 | $ | (1,432) | $ | 6,140
+Quarter Ended October 31, 2026 | LPG | International | Corporate | Consolidated
+Net Earnings (Loss) | $ | 2,539 | $ | 965 | $ | (1,269) | $ | 2,235
+Add/(Less):
+Interest Expense | 299 | 19 | 293 | 611
+Interest Income | (2) | (121) | (100) | (223)
+Income Taxes | 1,055 | 454 | (648) | 861
+Depreciation and Amortization | 1,525 | 90 | 1 | 1,616
+EBITDA | $ | 5,416 | $ | 1,407 | $ | (1,723) | $ | 5,100
+Year to Date October 31, 2025 | LPG | International | Corporate | Consolidated
+Net Earnings (Loss) | $ | 8,319 | $ | 1,284 | $ | (4,065) | $ | 5,538
+Add/(Less):
+Interest Expense | 624 | 23 | 1,472 | 2,119
+Interest Income | (2) | (311) | (39) | (352)
+Income Taxes | 2,460 | 724 | (1,508) | 1,676
+Depreciation and Amortization | 2,887 | 195 | 47 | 3,129
+EBITDA | $ | 14,288 | $ | 1,915 | $ | (4,093) | $ | 12,110
+Professional & Other Fees2 | — | — | 574 | 574
+Adjusted EBITDA | $ | 14,288 | $ | 1,915 | $ | (3,519) | $ | 12,684
+Year to Date October 31, 2026 | LPG | International | Corporate | Consolidated
+Net Earnings (Loss) | $ | 6,428 | $ | 1,759 | $ | (4,246) | $ | 3,941
+Add/(Less):
+Interest Expense | 600 | 30 | 607 | 1,237
+Interest Income | (2) | (236) | (100) | (338)
+Income Taxes | 1,949 | 877 | (1,248) | 1,578
+Depreciation and Amortization | 3,026 | 179 | 2 | 3,207
+EBITDA | $ | 12,001 | $ | 2,609 | $ | (4,985) | $ | 9,625
+2 Professional and other fees incurred during the three and six months ended October 31, 2025 related to the Company's integration of Nu Aire, Inc. ("Nu Aire"), whose acquisition closed on November 1, 2024
+About Non-GAAP Measures
+EBITDA and Segment EBITDA are calculated as net earnings (loss), less interest expense and interest income, income taxes, depreciation, and amortization. Adjusted EBITDA and Adjusted Segment EBITDA are calculated as EBITDA or Segment EBITDA less the impact of the professional and other fees related to the Company's integration of its subsidiary, Nu Aire, Inc. We believe EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA allow management and investors to compare our performance to other companies on a consistent basis without regard to interest expense and interest income, income taxes, depreciation, amortization or the costs incurred related to the integration of Nu Aire, Inc., which can vary significantly between companies depending upon many factors. EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA are not calculations based upon generally accepted accounting principles, and the method for calculating EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA can vary among companies. The amounts included in the EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA calculations, however, are derived from amounts included in the historical consolidated statements of operations. EBITDA, Segment EBITDA, Adjusted EBITDA, and Adjusted Segment EBITDA should not be considered as alternatives to net earnings (loss) or operating earnings (loss) as an indicator of the Company’s operating performance, or as an alternative to operating cash flows as a measure of liquidity.
+About Kewaunee Scientific
+Founded in 1906, Kewaunee Scientific Corporation is a recognized global leader in the design, manufacture, and installation of laboratory, healthcare, and technical furniture products. The Company’s portfolio includes laboratory casework, fume hoods, adaptable modular systems, healthcare storage solutions, epoxy resin work surfaces and sinks, biological safety cabinets, and other critical containment lab furniture solutions.
+The Company’s corporate headquarters are located in Statesville, North Carolina. Sales offices are located in the United States, India, Saudi Arabia, Spain, and Singapore. Three manufacturing facilities are located in Statesville serving the domestic and international markets, and one manufacturing facility is located in Bangalore, India serving the local, Asian, and African markets. The Company also operates manufacturing facilities in Plymouth and Long Lake, Minnesota, and maintains warehouse partnerships in the Netherlands and OEM partnerships in China through its acquisition of Nu Aire, Inc., supporting customers around the world.
+Learn more at http://www.kewaunee.com.
+This press release contains statements that the Company believes to be "forward-looking statements" within the meaning of the Private Securities Litigation Reform Act of 1995. All statements other than statements of historical fact included in this press release, including statements regarding the Company's future financial condition, results of operations, business operations and business prospects, are forward-looking statements. Words such as "anticipate," "estimate," "expect," "project," "intend," "plan," "predict," "believe" and similar words, expressions and variations of these words and expressions are intended to identify forward-looking statements. Such forward-looking statements are subject to known and unknown risks, uncertainties, assumptions, and other important factors that could significantly impact results or achievements expressed or implied by such forward-looking statements. Such factors, risks, uncertainties and assumptions include, but are not limited to: the risk that the proposed acquisition of Nycom may not be completed on the anticipated terms or timeline, or at all; the occurrence of any event, change or other circumstance that could give rise to the termination of the existing definitive agreement to acquire Nycom; the effect of the announcement or pendency of the proposed acquisition of Nycom on the Company’s relationships with business partners and employees and on the Company’s operating results; transaction-related costs, including costs of integration, relating to the proposed acquisition of Nycom; potential adjustments to the purchase
+price paid for Nycom; the Company’s ability to integrate and realize the anticipated benefits of the proposed acquisition of Nycom; competitive and general economic conditions, including disruptions from government mandates, both domestically and internationally, as well as supplier constraints and other supply disruptions; changes in customer demands; technological changes in our operations or in our industry; dependence on customers’ required delivery schedules; risks related to fluctuations in the Company’s operating results from quarter to quarter; risks related to international operations, including foreign currency fluctuations; changes in the legal and regulatory environment; changes in raw materials and commodity costs; acts of terrorism, war, governmental action, and natural disasters and other Force Majeure events. The cautionary statements made pursuant to the Reform Act herein and elsewhere by us should not be construed as exhaustive. We cannot always predict what factors would cause actual results to differ materially from those indicated by the forward-looking statements. Over time, our actual results, performance, or achievements will likely differ from the anticipated results, performance or achievements that are expressed or implied by our forward-looking statements, and such difference might be significant and harmful to our stockholders’ interest. Many important factors that could cause such a difference are described under the caption “Risk Factors,” in Item 1A of our Annual Report on Form 10-K for the fiscal year ended April 30, 2026, which you should review carefully, and in our subsequent quarterly reports on Form 10-Q and current reports on Form 8-K. These reports are available on our investor relations website at www.kewaunee.com and on the SEC website at www.sec.gov. These forward-looking statements speak only as of the date of this document. The Company assumes no obligation, and expressly disclaims any obligation, to update any forward-looking statements, whether as a result of new information, future events or otherwise.
+Kewaunee Scientific Corporation
+Condensed Consolidated Statements of Operations
+(Unaudited)
+($ and shares in thousands, except per share amounts)
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+Net sales | $ | 65,260 | $ | 70,096 | $ | 131,580 | $ | 141,200
+Cost of products sold | 47,167 | 50,376 | 93,848 | 100,550
+Gross profit | 18,093 | 19,720 | 37,732 | 40,650
+Operating expenses | 14,751 | 15,613 | 31,232 | 31,733
+Operating profit | 3,342 | 4,107 | 6,500 | 8,917
+Other income, net | 532 | 407 | 560 | 575
+Interest expense | (611) | (1,061) | (1,237) | (2,119)
+Profit before income taxes | 3,263 | 3,453 | 5,823 | 7,373
+Income tax expense | 861 | 915 | 1,578 | 1,676
+Net earnings | 2,402 | 2,538 | 4,245 | 5,697
+Less: Net earnings attributable to the non-controlling interest | 167 | 93 | 304 | 159
+Net earnings attributable to Kewaunee Scientific Corporation | $ | 2,235 | $ | 2,445 | $ | 3,941 | $ | 5,538
+Net earnings per share attributable to Kewaunee Scientific Corporation stockholders
+Basic | $ | 0.77 | $ | 0.85 | $ | 1.36 | $ | 1.94
+Diluted | $ | 0.76 | $ | 0.82 | $ | 1.35 | $ | 1.86
+Weighted average number of common shares outstanding
+Basic | 2,895 | 2,866 | 2,888 | 2,859
+Diluted | 2,935 | 2,990 | 2,928 | 2,977
+Kewaunee Scientific Corporation
+Condensed Consolidated Balance Sheets
+($ in thousands)
+October 31, 2026 | April 30, 2026
+(Unaudited)
+Assets
+Cash and cash equivalents | $ | 13,222 | $ | 9,950
+Restricted cash | 1,096 | 1,667
+Receivables, less allowances | 55,416 | 58,738
+Inventories | 30,339 | 30,533
+Prepaid expenses and other current assets | 6,006 | 4,509
+Total Current Assets | 106,079 | 105,397
+Net property, plant and equipment | 21,560 | 22,367
+Right of use assets | 9,110 | 10,791
+Deferred income taxes | 3,382 | 3,829
+Net intangible assets | 15,526 | 16,294
+Goodwill | 12,487 | 12,487
+Other assets | 9,158 | 7,146
+Total Assets | $ | 177,302 | $ | 178,311
+Liabilities and Stockholders' Equity
+Short-term borrowings | $ | 1,128 | $ | 74
+Current portion of lease obligations | 3,768 | 3,845
+Current portion of financing liability | 908 | 867
+Current portion of term loans | 4,893 | 4,893
+Accounts payable | 22,313 | 22,455
+Other current liabilities | 15,349 | 16,217
+Total Current Liabilities | 48,359 | 48,351
+Long-term portion of lease obligations | 5,070 | 6,569
+Long-term portion of financing liability | 25,297 | 25,765
+Long-term portion of term loans | 12,358 | 14,804
+Other non-current liabilities | 6,616 | 6,010
+Total Liabilities | 97,700 | 101,499
+Kewaunee Scientific Corporation Equity | 77,377 | 74,718
+Non-controlling interest | 2,225 | 2,094
+Total Stockholders' Equity | 79,602 | 76,812
+Total Liabilities and Stockholders' Equity | $ | 177,302 | $ | 178,311

@@ -2577,5 +2577,115 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/avav-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm",
     "saved_at": "2026-12-10T06:07:29+08:00"
+  },
+  {
+    "cik": "90168",
+    "company": "SIFCO INDUSTRIES INC",
+    "accession": "0001628280-26-078034",
+    "release_date": "2026-12-09",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 30.195,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 30,195"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 8.866,
+        "unit": "USD millions",
+        "quote": "Net income (loss) | $ | 8,866"
+      },
+      "diluted_eps": {
+        "value": 1.43,
+        "unit": "USD per share",
+        "quote": "Diluted earnings (loss) per share | $ | 1.43"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Better scheduling, staffing and pricing actions contributed to substantially stronger results than in fiscal 2025.",
+        "quote": "Those operational improvements, together with our pricing actions, contributed to substantially stronger financial results compared with fiscal 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The backlog is growing in military and commercial markets, and fiscal 2027 will focus on increasing throughput.",
+        "quote": "Our backlog continues to grow across our military and commercial markets, creating opportunities to increase shipments. In fiscal 2027, we’re focused on increasing throughput to support our customers’ growing demand,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes meaningful operational progress, substantially stronger results and a growing backlog, and mentions no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/90168-0001628280-26-078034.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/ex991sif009302026pressrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/90168/000162828026078034/0001628280-26-078034-index.htm",
+    "saved_at": "2026-12-11T06:10:40+08:00"
+  },
+  {
+    "cik": "55529",
+    "company": "KEWAUNEE SCIENTIFIC CORP /DE/",
+    "accession": "0000055529-26-000042",
+    "release_date": "2026-12-09",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 65.26,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 65,260"
+      },
+      "operating_income": {
+        "value": 3.342,
+        "unit": "USD millions",
+        "quote": "Operating profit | 3,342"
+      },
+      "net_income": {
+        "value": 2.235,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to Kewaunee Scientific Corporation | $ | 2,235"
+      },
+      "diluted_eps": {
+        "value": 0.76,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.76"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "Market conditions weigh on near-term results, but the long-term outlook is unchanged.",
+        "quote": "While current market conditions remain challenging to our near-term results, our positive long-term outlook is unchanged."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Project bidding is strong, but customers keep delaying decisions because of geopolitical uncertainty.",
+        "quote": "Project bidding continues to be strong, however, delays in decision making due to ongoing geopolitical uncertainty continue."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Management is focused on managing the cost structure and driving productivity.",
+        "quote": "We are maintaining our focus on managing our cost structure and driving productivity through our operating actions while carefully allocating capital to opportunities that can strengthen our competitive position."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls near-term conditions challenging and notes decision delays, but says the positive long-term outlook is unchanged."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/55529-0000055529-26-000042.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/prfy27q2earningsrelease.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/55529/000005552926000042/0000055529-26-000042-index.htm",
+    "saved_at": "2026-12-11T06:10:40+08:00"
   }
 ]
