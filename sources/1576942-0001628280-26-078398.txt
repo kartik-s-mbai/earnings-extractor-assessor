@@ -1,0 +1,200 @@
+Company: Stitch Fix, Inc. (CIK 1576942)
+Accession: 0001628280-26-078398
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/exhibit991-q127.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1576942/000162828026078398/0001628280-26-078398-index.htm
+Saved: 2026-12-12T06:10:43+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 exhibit991-q127.htm EX-99.1
+Exhibit 99.1
+Stitch Fix Announces First Quarter of Fiscal Year 2027 Financial Results
+SAN FRANCISCO, December 10, 2026 (BUSINESSWIRE) -- Stitch Fix, Inc. (NASDAQ: SFIX), the leading online personal styling service, today announced its financial results for the first quarter of fiscal 2027 ended October 31, 2026.
+“We delivered first-quarter revenue and adjusted EBITDA above our expectations,” said Matt Baer, CEO, Stitch Fix. “Revenue per active client grew 5.2% year over year, showing the progress we’re making to deepen engagement and serve more of our clients’ apparel, footwear and accessories needs. I’m proud of our team’s disciplined execution of our transformation strategy and the more compelling and personalized styling experience we’ve built. Looking ahead, we remain focused on giving clients more reasons to choose Stitch Fix and investing with discipline to support durable, profitable growth.”
+First Quarter Fiscal 2027 Key Metrics and Financial Highlights
+•Net revenue of $329.4 million, a decrease of 3.7% year-over-year.
+•Active clients of 2.271 million, a decrease of 0.3% quarter-over-quarter and a decrease of 1.6% year-over-year.
+•Net revenue per active client of $588, an increase of 5.2% year-over-year.
+•Gross profit of $144.9 million, a decrease of 3.0% year-over-year and gross margin of 44.0%, an increase of 40 basis points year-over-year.
+•Net loss of $4.2 million and net loss margin of 1.3%; diluted loss per share of $0.03.
+•Adjusted EBITDA of $6.1 million and Adjusted EBITDA margin of 1.9%.
+•Net cash provided by operating activities of $10.0 million and free cash flow of $4.9 million.
+•Cash, cash equivalents, and investments of $206.2 million; and no debt.
+Financial Outlook
+Stitch Fix’s financial outlook for the second quarter of fiscal 2027, ending January 30, 2027, is as follows:
+Q2 2027
+Net Revenue | $340 million - $345 million | (0.4)% - 1.1% YoY
+Adjusted EBITDA | $12 million - $15 million | 3.5% - 4.3% margin
+Stitch Fix’s fiscal year is a 52-week or 53-week period ending on the Saturday closest to July 31. Fiscal years 2026 and 2027 are 52-week years.
+Stitch Fix’s financial outlook for fiscal year 2027 is as follows:
+Fiscal Year 2027
+Net Revenue | $1.310 billion - $1.360 billion | (2.8)% - 0.9% YoY
+Adjusted EBITDA | $27 million - $42 million | 2.1% - 3.1% margin
+Stitch Fix expects its full fiscal year 2027 gross margin to be between 43% and 44%. Stitch Fix also expects to generate positive free cash flow for the full year.
+1
+Stitch Fix has not reconciled its Adjusted EBITDA outlook to GAAP net income (loss) or free cash flow outlook to net cash flows from operating activities because it does not provide an outlook for GAAP net income (loss) or net cash flows from operating activities due to the uncertainty and potential variability of restructuring and other one-time costs, net other income (expense), provision for income taxes, stock-based compensation expense, or net cash flows from operating activities, which are reconciling items between the non-GAAP financial measure and the corresponding GAAP measure. Because Stitch Fix cannot reasonably predict such items, a reconciliation of the non-GAAP financial measure outlooks to the corresponding GAAP measures are not available without unreasonable effort. We caution, however, that such items could have a significant impact on the calculation of GAAP net income (loss) and free cash flow. For more information regarding the non-GAAP financial measures discussed in this release, please see “Non-GAAP Financial Measures” below.
+Conference Call and Webcast Information
+Matt Baer, Chief Executive Officer of Stitch Fix, and David Aufderhaar, Chief Financial Officer of Stitch Fix, will host a conference call at 2:00 p.m. Pacific Time today to discuss the Company’s financial results and outlook. A live webcast of the call will be accessible on the investor relations section of the Stitch Fix website at https://investors.stitchfix.com.
+To access the call by phone, please register at the following link:
+Dial-In Registration: https://events.q4inc.com/analyst/347067453?pwd=bGfg8U1O
+Upon registration, telephone participants will receive the dial-in number along with a unique passcode that can be used to access the call. A replay of the webcast will also be available for a limited time at https://investors.stitchfix.com.
+About Stitch Fix, Inc.
+Stitch Fix (NASDAQ: SFIX) is the leading online personal styling service that helps people discover the styles they will love that fit perfectly so they always look - and feel - their best. Few things are more personal than getting dressed, but finding clothing that fits and looks great can be a challenge. Stitch Fix solves that problem. By pairing expert stylists with best-in-class AI and recommendation algorithms, the company leverages its assortment of exclusive and national brands to meet each client's individual tastes and needs, making it convenient for clients to express their personal style without having to spend hours in stores or sifting through endless choices online. Stitch Fix, which was founded in 2011, is headquartered in San Francisco. For more information, please visit https://www.stitchfix.com.
+Forward-Looking Statements
+This press release, and the related conference call and webcast, contain forward-looking statements within the meaning of the federal securities laws. All statements other than statements of historical fact could be deemed forward looking, including but not limited to statements regarding our expectations for future financial performance, including our revenue growth, profitability and long-term targets; our outlook on financial results and metrics; our expectations regarding our market and wallet share, market opportunity, client growth, retention, engagement and other trends, our expectation with respect to the impact of our strategies, priorities, and investments, including our transformation strategy and plans for enhancements to our client experience, our financial results and key metrics; our plans and expectations with respect to our product offerings, client experience, AI initiatives and our use of AI technologies, and plans for category expansion; our assessment of the impact of the macroeconomic environment on our results of operations and future performance; our ability to navigate a dynamic consumer environment; and our expectations regarding future costs and metrics, including gross margin, free cash flow, average order value, inventory levels, and advertising spend. These statements involve substantial risks and uncertainties, including risks and uncertainties related to the current macroeconomic environment; our ability to generate sufficient net revenue to offset our costs; changing consumer behavior; the effect of changes in and uncertainty regarding tariffs or trade policies and our ability to mitigate tariff-related risks; our ability to acquire, engage, and retain clients; our ability to provide offerings and services that achieve market acceptance; competition in our industry; our data science and technology, Stylists, operations, marketing initiatives, and other key strategic areas, including the implementation of our transformation strategy; risks related to our technology infrastructure and use of AI; risks related to our inventory levels and management; risks related to our supply chain, sourcing of materials and shipping of merchandise; our ability to forecast our future operating results; our ability to respond to technical incidents and the impact of the same on our financial performance; and other risks described in the filings we make with the SEC. Further information on these and other factors that could cause our financial results, performance, and achievements to differ materially from any results, performance, or achievements anticipated, expressed, or implied by these forward-looking statements is included in filings we make with the SEC from time to time, including in the section titled “Risk Factors” in our Annual Report on Form 10-K for the fiscal year ended August 1, 2026. These documents are available on the SEC Filings section of the investor relations section of our website at: https://investors.stitchfix.com. We undertake no obligation to update any forward-looking statements made in this press release to reflect events or circumstances after the date of this press release or to reflect new information or the occurrence of unanticipated events, except as required by law. The achievement or success of the matters covered by such forward-looking statements involves known and unknown risks, uncertainties, and assumptions. If any such risks or uncertainties materialize or if any of the assumptions prove incorrect, our results could differ materially from the results expressed or implied by the forward-looking statements
+2
+we make. You should not rely upon forward-looking statements as predictions of future events. Forward-looking statements represent our management’s beliefs and assumptions only as of the date such statements are made.
+3
+STITCH FIX, INC.
+UNAUDITED CONDENSED CONSOLIDATED BALANCE SHEETS
+(In thousands, except per share amounts) | October 31, 2026 | August 1, 2026
+Assets
+Current assets:
+Cash and cash equivalents | $ | 88,875 | $ | 95,301
+Short-term investments | 68,158 | 77,242
+Inventory, net | 139,764 | 122,707
+Prepaid expenses and other current assets | 20,813 | 53,058
+Total current assets | 317,610 | 348,308
+Long-term investments | 49,196 | 48,380
+Property and equipment, net | 39,039 | 40,440
+Operating lease right-of-use assets | 65,477 | 39,236
+Other long-term assets | 2,983 | 3,058
+Total assets | $ | 474,305 | $ | 479,422
+Liabilities and Stockholders’ Equity
+Current liabilities:
+Accounts payable | $ | 121,741 | $ | 89,208
+Operating lease liabilities | 24,453 | 20,877
+Accrued liabilities | 64,682 | 109,767
+Gift card liability | 5,642 | 5,923
+Deferred revenue | 7,743 | 6,862
+Other current liabilities | 3,222 | 3,035
+Total current liabilities | 227,483 | 235,672
+Operating lease liabilities, net of current portion | 67,767 | 47,468
+Other long-term liabilities | 183 | 183
+Total liabilities | 295,433 | 283,323
+Commitments and contingencies
+Stockholders’ equity:
+Class A common stock, $0.00002 par value | 1 | 1
+Class B common stock, $0.00002 par value | 1 | 1
+Additional paid-in capital | 767,704 | 762,006
+Accumulated other comprehensive income (loss) | (1,028) | (884)
+Accumulated deficit | (512,764) | (508,598)
+Treasury stock, at cost | (75,042) | (56,427)
+Total stockholders’ equity | 178,872 | 196,099
+Total liabilities and stockholders’ equity | $ | 474,305 | $ | 479,422
+4
+STITCH FIX, INC.
+UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS AND COMPREHENSIVE LOSS
+For the Three Months Ended
+(In thousands, except share and per share amounts) | October 31, 2026 | November 1, 2025
+Revenue, net | $ | 329,410 | $ | 342,127
+Cost of goods sold | 184,508 | 192,803
+Gross profit | 144,902 | 149,324
+Gross margin | 44.0 | % | 43.6 | %
+Selling, general, and administrative expenses | 150,859 | 157,899
+Operating loss | (5,957) | (8,575)
+Interest income | 1,889 | 2,356
+Other expense, net | (22) | (85)
+Loss before income taxes | (4,090) | (6,304)
+Provision for income taxes | 76 | 58
+Net loss | (4,166) | (6,362)
+Other comprehensive loss:
+Change in unrealized gains and losses on available-for-sale securities, net of tax | (144) | 109
+Total other comprehensive income (loss), net of tax | (144) | 109
+Comprehensive loss | $ | (4,310) | $ | (6,253)
+Loss per share attributable to common stockholders:
+Basic | $ | (0.03) | $ | (0.05)
+Diluted | $ | (0.03) | $ | (0.05)
+Weighted-average shares used to compute loss per share attributable to common stockholders:
+Basic | 130,837,926 | 133,345,590
+Diluted | 130,837,926 | 133,345,590
+5
+STITCH FIX, INC.
+UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF CASH FLOWS
+For the Three Months Ended
+(In thousands) | October 31, 2026 | November 1, 2025
+Cash Flows from Operating Activities:
+Net loss | $ | (4,166) | $ | (6,362)
+Adjustments to reconcile net loss to net cash provided by operating activities:
+Change in inventory reserves | 1,080 | 2,308
+Stock-based compensation expense | 6,366 | 11,496
+Depreciation, amortization, and accretion | 5,679 | 5,994
+Other | 27 | 2,288
+Change in operating assets and liabilities:
+Inventory | (18,137) | (25,441)
+Prepaid expenses and other assets | 32,273 | 883
+Operating lease right-of-use assets and liabilities | (2,366) | (3,485)
+Accounts payable | 33,310 | 30,377
+Accrued liabilities | (44,902) | (7,159)
+Deferred revenue | 881 | (244)
+Gift card liability | (281) | (311)
+Other liabilities | 187 | 569
+Net cash provided by operating activities | 9,951 | 10,913
+Cash Flows from Investing Activities:
+Purchases of property and equipment | (5,041) | (5,339)
+Purchases of securities available-for-sale | (10,100) | (9,410)
+Sales of securities available-for-sale | — | 1,500
+Maturities of securities available-for-sale | 18,330 | 7,500
+Net cash provided by (used in) investing activities | 3,189 | (5,749)
+Cash Flows from Financing Activities:
+Proceeds from the exercise of stock options, net | 774 | 248
+Payments for tax withholdings related to vesting of share-based awards | (1,725) | (4,870)
+Repurchase of common stock | (18,615) | —
+Net cash used in financing activities | (19,566) | (4,622)
+Net increase (decrease) in cash and cash equivalents | (6,426) | 542
+Cash and cash equivalents at beginning of period | 95,301 | 113,952
+Cash and cash equivalents at end of period | $ | 88,875 | $ | 114,494
+Supplemental Disclosure of Non-Cash Investing and Financing Activities:
+Purchases of property and equipment included in accounts payable and accrued liabilities | $ | 955 | $ | 1,370
+Capitalized stock-based compensation | $ | 283 | $ | 482
+6
+Non-GAAP Financial Measures
+The Company reports its financial results in accordance with generally accepted accounting principles in the United States (“GAAP”). However, management believes that certain non-GAAP financial measures provide users of its financial information with additional useful information in evaluating the Company’s performance. The Company believes that adjusted EBITDA (“Adjusted EBITDA”) and Adjusted EBITDA margin, which is defined as Adjusted EBITDA divided by net revenue for the period, are frequently used by investors and securities analysts in their evaluations of companies, and that this supplemental measure facilitates comparisons between companies. The Company believes free cash flow (“Free Cash Flow”) is an important metric because it represents a measure of how much cash the Company has available for discretionary and non-discretionary items after the deduction of capital expenditures. These non-GAAP financial measures may be different than similarly titled measures used by other companies.
+These non-GAAP financial measures should not be considered in isolation from, or as substitutes for, financial information prepared in accordance with GAAP. There are several limitations related to the use of these non-GAAP financial measures as compared to the closest comparable GAAP measures. Some of these limitations include:
+•Adjusted EBITDA excludes interest income and other (income) expense, net as these items are not components of our core business;
+•Adjusted EBITDA does not reflect provision for income taxes, which may increase or decrease cash available;
+•Adjusted EBITDA excludes the recurring, non-cash expenses of depreciation and amortization of property and equipment and, although these are non-cash expenses, the assets being depreciated and amortized may have to be replaced in the future;
+•Adjusted EBITDA excludes the non-cash expense of stock-based compensation, which has been, and will continue to be for the foreseeable future, an important part of how we attract and retain employees and a significant recurring expense in our business;
+•Adjusted EBITDA excludes costs incurred related to discrete restructuring plans and other one-time costs that are fundamentally different in strategic nature and frequency from ongoing initiatives. We believe exclusion of these items facilitates a more consistent comparison of operating performance over time, however these costs do include cash outflows;
+•Adjusted EBITDA excludes non-ordinary course legal fees for specific proceedings that we have determined arise outside of the ordinary course of business and are nonrecurring, infrequent, or unusual; and
+•Free Cash Flow does not represent the total residual cash flow available for discretionary purposes and does not reflect future contractual commitments.
+7
+Adjusted EBITDA
+We define Adjusted EBITDA as net loss excluding interest income, other (income) expense, net, provision for income taxes, depreciation and amortization, stock-based compensation expense, restructuring and other one-time costs, and non-ordinary course legal fees. We define Adjusted EBITDA margin as Adjusted EBITDA divided by net revenue for the period. The following table presents a reconciliation of net loss, the most comparable GAAP financial measure, to Adjusted EBITDA, and net loss margin, the most comparable GAAP financial measure, to Adjusted EBITDA margin, for each of the periods presented:
+For the Three Months Ended
+(in thousands) | October 31, 2026 | November 1, 2025
+Net loss | $ | (4,166) | $ | (6,362)
+Add (deduct):
+Interest income | (1,889) | (2,356)
+Other expense, net | 22 | 85
+Provision for income taxes | 76 | 58
+Depreciation and amortization | 5,739 | 6,285
+Stock-based compensation expense | 6,366 | 11,496
+Non-ordinary course legal fees (1) | — | 4,223
+Adjusted EBITDA | $ | 6,148 | $ | 13,429
+Revenue, net | $ | 329,410 | $ | 342,127
+Net loss margin | (1.3) | % | (1.9) | %
+Adjusted EBITDA margin | 1.9 | % | 3.9 | %
+(1) Non-ordinary course legal fees include costs related to a specific class action lawsuit.
+Free Cash Flow
+We define Free Cash Flow as cash flows from operating activities, reduced by purchases of property and equipment that are included in cash flows from investing activities. The following table presents a reconciliation of net cash flows provided by operating activities, the most comparable GAAP financial measure, to Free Cash Flow for each of the periods presented:
+For the Three Months Ended
+(in thousands) | October 31, 2026 | November 1, 2025
+Free Cash Flow reconciliation:
+Net cash provided by operating activities | $ | 9,951 | $ | 10,913
+Deduct:
+Purchases of property and equipment | (5,041) | (5,339)
+Free Cash Flow | $ | 4,910 | $ | 5,574
+Net cash provided by (used in) investing activities | $ | 3,189 | $ | (5,749)
+Net cash used in financing activities | $ | (19,566) | $ | (4,622)
+8
+Operating Metrics
+October 31, 2026 | August 1, 2026 | May 2, 2026 | January 31, 2026 | November 1, 2025
+Active clients (in thousands) | 2,271 | 2,277 | 2,309 | 2,288 | 2,307
+Net revenue per active client | $ | 588 | $ | 592 | $ | 578 | $ | 577 | $ | 559
+Active Clients
+We believe that the number of active clients is a key indicator of the overall health of our business. We define an active client as a client who checked out a Fix or was shipped an item via Freestyle in the preceding 52 weeks, measured as of the last day of that period. Clients check out a Fix when they indicate what items they are keeping through our mobile application or on our website. We consider each Women’s, Men’s, or Kids account as a client, even if they share the same household. A single person could have multiple accounts and count as multiple active clients.
+Net Revenue per Active Client
+We believe that net revenue per active client is an indicator of client engagement and satisfaction. We calculate net revenue per active client based on net revenue over the preceding four fiscal quarters divided by the number of active clients measured as of the last day of the period.
+IR Contact: ir@stitchfix.com | PR Contact: media@stitchfix.com
+9
