@@ -1,0 +1,79 @@
+Company: PURE BIOSCIENCE, INC. (CIK 1006028)
+Accession: 0001493152-26-056663
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/0001493152-26-056663-index.htm
+Saved: 2026-12-16T06:10:47+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 ex99-1.htm EX-99.1
+Exhibit 99.1
+PURE Bioscience Reports Fiscal First Quarter 2027
+Financial Results
+EL CAJON, Calif. – PURE Bioscience, Inc. (OTCQB: PURE) (“PURE,” the “Company” or “we”), creator of the patented non-toxic silver dihydrogen citrate (SDC) antimicrobial, today reported financial results for the fiscal first quarter ended October 31, 2026.
+Summary of Results of Operations – Fiscal First Quarter
+● | Net product sales were $767,000 and $707,000 for the fiscal first quarter ended October 31, 2026 and 2025, respectively. The $60,000 increase was attributable to higher sales across our end-user customer base.
+● | Net loss for the fiscal first quarter ended October 31, 2026 was $385,000, compared to $464,000 for the fiscal first quarter ended October 31, 2025.
+● | Net loss, excluding share-based compensation, for the fiscal first quarter ended October 31, 2026 was $350,000, compared to $430,000 for the fiscal first quarter ended October 31, 2025.
+● | Net loss per share was ($0.00) and ($0.00) for the fiscal first quarter ended October 31, 2026 and 2025, respectively.
+Jeff Kitchell, Chief Executive Officer, stated, “Our record-breaking first quarter, outside of COVID-19-related sales, reflects the proven performance of our SDC technology and the growing confidence customers place in our products. This momentum demonstrates the progress we’ve made in strengthening relationships with direct customers and distributors, expanding market adoption, and building a more sustainable business. Our priorities remain focused on expanding the reach of our technology while continuing to reduce costs. With earlier industry disruptions having a diminishing impact, we remain confident in our ability to sustain year-over-year quarterly growth.”
+About PURE Bioscience, Inc.
+PURE is committed to redefining chemical safety through its innovative technology. Focused on efficacy and effectiveness, PURE develops advanced solutions that meet the highest safety standards and deliver best-in-class results for its consumers and distributors. PURE continues to develop and commercialize its proprietary antimicrobial products, primarily for the food and beverage industry. We provide solutions to combat the health and environmental challenges posed by pathogens and ensure hygienic control. Our technology platform is based on patented, stabilized ionic silver, and our products contain silver dihydrogen citrate, better known as SDC. This broad-spectrum, non-toxic antimicrobial agent formulates well with other compounds. As a platform technology, SDC is distinguished from existing products in the marketplace because of its superior efficacy, reduced toxicity, and mitigation of bacterial resistance. Additional information on PURE is available at www.purebio.com.
+Forward-looking Statements: Any statements contained in this press release that do not describe historical facts may constitute forward-looking statements as that term is defined in the Private Securities Litigation Reform Act of 1995. Statements in this press release, including quotes from management, concerning the Company’s expectations, plans, business outlook, future performance, future potential revenues, expected results of the Company’s marketing efforts, the execution of contracts under negotiation, and any other statements concerning assumptions made or expectations as to any future events, conditions, performance or other matters, are “forward-looking statements.” Forward-looking statements inherently involve risks and uncertainties that could cause our actual results to differ materially from any forward-looking statements. Factors that could cause or contribute to such differences include, but are not limited to, the Company’s failure to implement or otherwise achieve the benefits of its proposed business initiatives and plans; acceptance of the Company’s current and future products and services in the marketplace, including the Company’s ability to convert successful evaluations and tests for PURE products into customer orders and customers continuing to place product orders as expected and to expand their use of the Company’s products; the Company’s ability to maintain relationships with its partners and other counterparties; the Company’s ability to generate sufficient revenues and reduce its operating expenses in order to reach profitability; the Company’s ability to raise the funding required to support its continued operations and the implementation of its business plan; the ability of the Company to develop effective new products and receive required regulatory approvals for such products, including the required data and regulatory approvals required to use its SDC-based technology; competitive factors, including customer acceptance of the Company’s SDC-based products that are typically more expensive than existing treatment chemicals; dependence upon third-party vendors, including to manufacture its products; and other risks detailed in the Company’s periodic report filings with the Securities and Exchange Commission (the SEC), including its Form 10-K for the fiscal year ended July 31, 2026 and Form 10-Q for the fiscal first quarter ended October 31, 2026. You should not place undue reliance on these forward-looking statements, which speak only as of the date of this press release. By making these forward-looking statements, the Company undertakes no obligation to update these statements for revisions or changes after the date of this release.
+Contact:
+Mark Elliott, VP Finance
+PURE Bioscience, Inc.
+619-596-8600
+PURE Bioscience, Inc.
+Condensed Consolidated Balance Sheets
+October 31, 2026 | July 31, 2026
+(Unaudited)
+Assets
+Current assets
+Cash and cash equivalents | $ | 715,000 | $ | 569,000
+Accounts receivable | 276,000 | 334,000
+Inventories, net | 199,000 | 193,000
+Restricted cash | 75,000 | 75,000
+Prepaid expenses | 55,000 | 14,000
+Total current assets | 1,320,000 | 1,185,000
+Property and equipment, net | 7,000 | 8,000
+Total assets | $ | 1,327,000 | $ | 1,193,000
+Liabilities and stockholders’ deficiency
+Current liabilities
+Accounts payable | $ | 705,000 | $ | 820,000
+Convertible notes payable to related parties, current (including $2,241,000 and $1,251,000, respectively, past due) | 4,015,000 | 3,381,000
+Accrued liabilities | 111,000 | 170,000
+Total current liabilities | 4,831,000 | 4,371,000
+Convertible notes payable to related parties non-current | 2,690,000 | 3,221,000
+Total liabilities | 7,521,000 | 7,592,000
+Commitments and contingencies
+Stockholders’ deficiency
+Preferred stock, $0.01 par value: 5,000,000 shares authorized, no shares issued and outstanding | — | —
+Common stock, $0.01 par value: 250,000,000 shares authorized, 140,201,055 shares issued and outstanding at October 31, 2026, and 130,017,569 shares issued and outstanding at July 31, 2026 | 1,403,000 | 1,301,000
+Additional paid-in capital | 134,265,000 | 133,777,000
+Accumulated deficit | (141,862,000 | ) | (141,477,000 | )
+Total stockholders’ deficiency | (6,194,000 | ) | (6,399,000 | )
+Total liabilities and stockholders’ deficiency | $ | 1,327,000 | $ | 1,193,000
+PURE Bioscience, Inc.
+Condensed Consolidated Statements of Operations
+(Unaudited)
+Three months ended
+October 31,
+2026 | 2025
+Net product sales | $ | 767,000 | $ | 707,000
+Royalty revenue | 2,000 | 1,000
+Total revenue | 769,000 | 708,000
+Cost of goods sold | 332,000 | 258,000
+Gross Profit | 437,000 | 450,000
+Operating costs and expenses
+Selling, general and administrative | 639,000 | 743,000
+Research and development | 75,000 | 86,000
+Total operating costs and expenses | 714,000 | 829,000
+Loss from operations | (277,000 | ) | (379,000 | )
+Other income (expense)
+Interest expense, net | (105,000 | ) | (94,000 | )
+Other income, net | (3,000 | ) | 9,000
+Total other income (expense) | (108,000 | ) | (85,000 | )
+Net loss | $ | (385,000 | ) | $ | (464,000 | )
+Basic and diluted net loss per share | $ | (0.00 | ) | $ | (0.00 | )
+Shares used in computing basic and diluted net loss per share | 131,788,610 | 111,886,473

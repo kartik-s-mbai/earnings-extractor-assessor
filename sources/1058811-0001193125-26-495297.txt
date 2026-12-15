@@ -1,0 +1,195 @@
+Company: IMMERSION CORP (CIK 1058811)
+Accession: 0001193125-26-495297
+Results released: 2026-12-14
+Press release: https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/immr-ex99_1.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/0001193125-26-495297-index.htm
+Saved: 2026-12-16T06:10:47+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 immr-ex99_1.htm EX-99.1
+Exhibit 99.1
+Immersion Corporation Reports Second Quarter of Fiscal 2027 Results
+GAAP Net Income Attributable to Immersion Stockholders of $13.7 million or $0.44 per diluted share
+Non-GAAP Net Income Attributable to Immersion Stockholders of $24.5 million or $0.73 per diluted share
+Increases Quarterly Dividend by 33% to $0.10 per share
+AVENTURA, FL, December 14, 2026 – Immersion Corporation (“Immersion”, the “Company”, “we”, “us” or “our”) (Nasdaq: IMMR), a premier licensing company of technologies for haptics, reported financial results for the second quarter of its fiscal year ending April 30, 2027 (“Fiscal 2027”).
+Second Quarter of Fiscal 2027 Consolidated Financial Summary(1):
+•
+Total revenues of $667.8 million for the three months ended October 31, 2026, compared to $650.2 million for the three months ended October 31, 2025. Total revenues of $962.2 million for the six months ended October 31, 2026, compared to $942.2 million for the six months ended October 31, 2025.
+•
+GAAP Operating expenses were $87.8 million for the three months ended October 31, 2026, compared to $95.0 million for the three months ended October 31, 2025. GAAP Operating expenses were $168.2 million for the six months ended October 31, 2026, compared to $179.8 million for the six months ended October 31, 2025.
+•
+Non-GAAP Operating expenses were $77.0 million for the three months ended October 31, 2026, compared to $77.4 million for the three months ended October 31, 2025. Non-GAAP Operating expenses were $145.7 million for the six months ended October 31, 2026, compared to $144.4 million for the six months ended October 31, 2025.
+•
+GAAP Net income attributable to Immersion stockholders was $13.7 million, or $0.44 per diluted share, for the three months ended October 31, 2026, compared to $12.0 million, or $0.36 per diluted share, for the three months ended October 31, 2025. GAAP Net income attributable to Immersion stockholders was $18.6 million, or $0.56 per diluted share, for the six months ended October 31, 2026, compared to $11.1 million, or $0.33 per diluted share, for the six months ended October 31, 2025.
+•
+Non-GAAP Net income attributable to Immersion stockholders was $24.5 million, or $0.73 per diluted share, for the three months ended October 31, 2026, compared to $29.6 million, or $0.89 per diluted share, for the three months ended October 31, 2025. Non-GAAP Net income attributable to Immersion stockholders was $41.1 million, or $1.23 per diluted share, for the six months ended October 31, 2026, compared to $46.5 million, or $1.41 per diluted share, for the six months ended October 31, 2025.
+(1) On June 10, 2024, the Company closed certain transactions with Barnes & Noble Education, Inc. (“Barnes & Noble Education”). As part of the transactions, the Company acquired 42% of all outstanding common shares of Barnes & Noble Education, as well as control over Barnes & Noble Education through the five Immersion-appointed board seats. As of October 31, 2026, Immersion’s stock ownership had reduced to 32.2% as a result of additional issuances of Barnes & Noble Education’s common stock to noncontrolling stockholders. The financial information presented in this press release includes the consolidated financial information of Barnes & Noble Education for the fiscal three months and six months ended October 31, 2026 and 2025. The Company owns approximately 11.2 million shares of Barnes & Noble Education’s common stock.
+Eric Singer, Chairman and Chief Executive Officer, stated, “We continue to execute on our strategic priorities with the overarching objective of maximizing long-term shareholder value. The increase in our quarterly dividend reflects our ongoing commitment to returning capital to shareholders. Since initiating our dividend program when I became CEO in January 2023, we have returned $1.08 per share to shareholders while simultaneously pursuing initiatives to maximize the value of our licensing business and maintaining a disciplined and thoughtful approach to capital allocation. As we have consistently communicated, our financial performance may fluctuate from quarter to quarter,
+but our focus remains unwavering on executing the initiatives that we believe will deliver the greatest long-term value to our shareholders.”
+In light of the Company’s strong balance sheet and financial performance, the Company’s board of directors declared a quarterly cash dividend of $0.10 per share of common stock payable to shareholders of record as of January 18, 2027. The dividend will be payable on January 29, 2027. This represents a 33% increase over the prior $0.075 quarterly dividend. This will mark our seventeenth consecutive quarterly dividend.
+On December 11, 2026, our Board approved an amendment to extend the expiration date of the Company’s current stock repurchase program that was set to expire on December 29, 2026 to December 29, 2028. As of October 31, 2026, the Company had $39.3 million available for repurchase under the stock repurchase program. Any stock repurchases may be made through open market and privately negotiated transactions, at such times and in such amounts as management deems appropriate, including pursuant to one or more Rule 10b5-1 trading plans adopted in accordance with Rule 10b5-1 of the Exchange Act. Additionally, in connection with the initial approval of the stock repurchase program, the Board authorized the use of any derivative or similar instrument to effect stock repurchase transactions, including without limitation, accelerated share repurchase contracts, equity forward transactions, equity option transactions, equity swap transactions, cap transactions, collar transactions, naked put options, floor transactions or other similar transactions or any combination of the foregoing transactions. The stock repurchase program was implemented as a method to return value to the Company’s stockholders. The timing, pricing and sizes of any repurchases will depend on a number of factors, including the market price of the Company’s common stock and general market and economic conditions. The stock repurchase program does not obligate the Company to repurchase any dollar amount or number of shares, and the program may be suspended or discontinued at any time.
+About Immersion Corporation
+Immersion Corporation (Nasdaq: IMMR) was incorporated in 1993 in California and reincorporated in Delaware in 1999.
+The Company is a leading provider of touch feedback technology, also known as haptics. The Company accelerates and scales haptic experiences by providing haptic technology for mobile, automotive, gaming, and consumer electronics. Haptic technology creates immersive and realistic experiences that enhance digital interactions by engaging users’ sense of touch. Learn more at www.immersion.com.
+On June 10, 2024, we acquired a controlling interest in Barnes & Noble Education. Barnes & Noble Education is a contract operator of physical and virtual bookstores for college and university campuses and K-12 institutions across the United States. Barnes & Noble Education is also a textbook wholesaler and inventory management hardware and software provider. Barnes & Noble Education operates physical, virtual, and custom bookstores, delivering essential educational content, tools, and general merchandise within a dynamic omnichannel retail environment.
+Use of Non-GAAP Financial Measures
+The Company reports all required financial information in accordance with generally accepted accounting principles (“GAAP”), but it believes that evaluating its ongoing operating results may be difficult to understand if limited to reviewing only GAAP financial measures. The Company discloses certain non-GAAP information, such as Non-GAAP Net income (loss) attributable to Immersion stockholders, Non-GAAP Net income (loss) per diluted common share attributable to Immersion stockholders, and Non-GAAP Operating expenses because it is useful in understanding the Company’s performance as it excludes certain non-cash expenses like stock-based compensation, depreciation and amortization expense, impairment loss, other (income) expense, and other nonrecurring charges that many investors feel may obscure the Company’s true operating performance. Likewise, management uses these non-GAAP financial measures to manage and assess the profitability of its business. Non-GAAP financial measures should be viewed in addition to, and not as an alternative for, the Company’s reported results under GAAP. The non-GAAP
+financial measures are not intended to be considered in isolation or as a substitute for results prepared in accordance with GAAP. Such non-GAAP financial measures are reconciled to their closest GAAP financial measures in tables contained in this press release.
+Forward-looking Statements
+This press release includes forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended (the “Securities Act”), and Section 21E of the Securities Exchange Act of 1934, as amended (the “Exchange Act”). The forward-looking statements involve risks and uncertainties. Forward-looking statements are identified by words such as “anticipates,” “believes,” “expects,” “intends,” “may,” “can,” “will,” “plans,” “estimates,” and other similar expressions. However, these words are not the only way we identify forward-looking statements. Examples of forward-looking statements include any expectations, projections, or other characterizations of future events, or circumstances, including but not limited to statements about the Company’s focus on protecting its intellectual property, either through the execution of new or renewal of license agreements or by proactive enforcement; continuing to pursue thoughtful capital allocation to increase long-term stockholder value, and the timing of any dividend payments.
+Because forward-looking statements relate to the future, they are subject to inherent uncertainties, risks and changes in circumstances that are difficult to predict and many of which are outside of our control. Actual results could differ materially from those projected in the forward-looking statements; therefore, we caution you not to place undue reliance on these forward-looking statements. Important factors that could cause our actual results and financial condition to differ materially from those indicated in the forward-looking statements include, among others, the following: the inability to predict the outcome of any litigation; the costs associated with any litigation and the risks related to our business, both direct and indirect, of initiating litigation, unanticipated changes in the markets in which the Company operates; the effects of the current macroeconomic climate; delay in or failure to achieve adoption of or commercial demand for the Company’s products or third party products incorporating the Company’s technologies; the inability of Immersion to renew existing licensing arrangements or enter into new licensing arrangements on favorable terms; the loss of a major customer; the ability of Immersion to protect and enforce its intellectual property rights and other factors. For a more detailed discussion of these factors, and other factors that could cause actual results to vary materially, interested parties should review the risk factors listed in Immersion’s Annual Report on Form 10-K for fiscal 2026 as filed with the U.S. Securities and Exchange Commission (the “SEC”), and Barnes & Noble Education’s Annual Report on Form 10-K for its fiscal year ended May 2, 2026 as filed with the SEC. Any forward-looking statements made by us in this press release speak only as of the date of this press release, and the Company does not intend to update these forward-looking statements after the date of this press release, except as required by law.
+Future dividends will be subject to further review and approval by the Board in accordance with applicable law. The Board reserves the right to declare, adjust or withdraw quarterly dividends in future periods as it reviews the Company’s capital allocation strategy from time to time.
+Immersion and the Immersion logo are trademarks of Immersion Corporation in the United States and other countries. All the other trademarks are the property of their respective owners. The use of the word “partner” or “partnership” in this press release does not mean a legal partner or legal partnership.
+(IMMR – C)
+IMMERSION CORPORATION
+CONDENSED CONSOLIDATED BALANCE SHEETS (UNAUDITED)
+(In thousands) | October 31, 2026 | April 30, 2026
+ASSETS
+Immersion
+Cash and cash equivalents | $ | 85,921 | $ | 129,868
+Investments – current | 75,257 | 42,168
+Accounts receivable, net | 2,234 | 1,952
+Receivable from broker for unsettled investment transactions (1) | 55,890 | 160
+Prepaid expenses and other current assets | 9,956 | 16,540
+229,258 | 190,688
+Barnes & Noble Education
+Cash and cash equivalents | 13,368 | 8,418
+Accounts receivable, net | 264,660 | 116,526
+Merchandise inventories, net | 285,572 | 298,347
+Textbook rental inventories, net | 46,331 | 27,035
+Prepaid expenses and other current assets | 33,665 | 34,138
+643,596 | 484,464
+Total Current Assets | 872,854 | 675,152
+Immersion
+Property and equipment, net | 28 | 57
+Long-term deposits | 172 | 188
+Other assets – noncurrent | 12,712 | 19,917
+12,912 | 20,162
+Barnes & Noble Education
+Property and equipment, net | 63,318 | 68,160
+Intangible assets, net | 85,809 | 87,733
+Goodwill | 69,162 | 69,162
+Operating lease right-of-use assets | 121,051 | 122,238
+Other assets – noncurrent | 9,023 | 9,735
+348,363 | 357,028
+Total Assets | $ | 1,234,129 | $ | 1,052,342
+IMMERSION CORPORATION
+CONDENSED CONSOLIDATED BALANCE SHEETS (UNAUDITED)
+(In thousands, except share and per share data) | October 31, 2026 | April 30, 2026
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Immersion
+Accounts payable | $ | 54 | $ | 16
+Payable to broker for unsettled investment transactions (1) | 16,257 | —
+Accrued compensation | 240 | 41
+Deferred revenue – current | 2,924 | 2,926
+Other current liabilities | 16,703 | 12,379
+36,178 | 15,362
+Barnes & Noble Education
+Accounts payable | 335,493 | 135,564
+Accrued liabilities | 58,498 | 64,522
+Deferred revenue – current | 34,958 | 10,419
+Operating lease liabilities – current | 58,837 | 67,484
+487,786 | 277,989
+Total Current Liabilities | 523,964 | 293,351
+Immersion
+Deferred revenue – noncurrent | 1,402 | 2,864
+Deferred income taxes – noncurrent | 13,584 | 14,177
+Other long-term liabilities | 12,807 | 11,726
+27,793 | 28,767
+Barnes & Noble Education
+Deferred income taxes – noncurrent | 4,006 | 2,225
+Operating lease liabilities – noncurrent | 79,851 | 84,197
+Deferred revenue – noncurrent | 2,614 | 2,774
+Other long-term liabilities | 2,487 | 2,623
+Long-term borrowings | — | 71,000
+88,958 | 162,819
+Total Liabilities | 640,715 | 484,937
+Commitments and contingencies (Note 16)
+Stockholders’ Equity:
+Common stock – $0.001 par value; 100,000,000 shares authorized; 50,632,411 and 33,324,280 shares issued and outstanding, respectively, at October 31, 2026; 50,374,852 and 33,125,749 shares issued and outstanding, respectively, at April 30, 2026 | 50 | 50
+Additional paid-in capital | 380,206 | 379,644
+Accumulated other comprehensive income | 122 | 122
+Accumulated earnings | 44,726 | 31,165
+Treasury stock: 17,308,131 and 17,249,103 shares as of October 31, 2026 and April 30, 2026, respectively, at cost | (114,236 | ) | (113,816 | )
+Total Stockholders’ Equity Attributable to Immersion Corporation Stockholders | 310,868 | 297,165
+Noncontrolling interest in consolidated subsidiaries | 282,546 | 270,240
+Total Stockholders’ Equity | 593,414 | 567,405
+Total Liabilities and Stockholders’ Equity | $ | 1,234,129 | $ | 1,052,342
+(1) The Company records purchases and sales of marketable securities and derivative instruments on a trade-date basis. Receivable from and payable to broker represent unsettled investment transactions executed on October 30, 2026 that settled on November 2, 2026. The Company reclassified these amounts on the Condensed Consolidated Balance Sheet as of April 30, 2026, to conform to the current period presentation. In the earlier presentation, receivable from broker and payable to broker were grouped under Accounts receivable, net and Other current liabilities, respectively.
+IMMERSION CORPORATION
+CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS (UNAUDITED)
+Three Months Ended October 31, | Six Months Ended October 31,
+(In thousands, except share and per share data) | 2026 | 2025 | 2026 | 2025
+REVENUES
+Immersion
+Royalty and license | $ | 3,806 | $ | 5,760 | $ | 7,610 | $ | 9,632
+Barnes & Noble Education
+Product and other | 619,274 | 598,211 | 896,133 | 872,390
+Rental income | 44,705 | 46,203 | 58,441 | 60,184
+663,979 | 644,414 | 954,574 | 932,574
+Total revenues | 667,785 | 650,174 | 962,184 | 942,206
+COST OF SALES (excludes depreciation and amortization expense)
+Barnes & Noble Education
+Product and other cost of sales | 503,458 | 489,511 | 730,708 | 715,685
+Rental cost of sales | 23,390 | 25,591 | 30,155 | 33,011
+Total cost of sales | 526,848 | 515,102 | 760,863 | 748,696
+OPERATING EXPENSES
+Immersion
+Selling and administrative expenses | 3,409 | 2,949 | 6,907 | 6,644
+Barnes & Noble Education
+Selling and administrative expenses | 76,576 | 77,282 | 143,892 | 145,087
+Depreciation and amortization expense | 5,202 | 10,487 | 15,406 | 20,884
+Other expense | 2,610 | 4,296 | 1,958 | 7,192
+84,388 | 92,065 | 161,256 | 173,163
+Total operating expenses | 87,797 | 95,014 | 168,163 | 179,807
+Operating income | 53,140 | 40,058 | 33,158 | 13,703
+Interest income and other income, net | 1,359 | 4,543 | 16,458 | 12,284
+Interest expense, net | 1,710 | 2,969 | 3,512 | 5,798
+Income before income taxes | 52,789 | 41,632 | 46,104 | 20,189
+Income tax expense | (16,904 | ) | (14,750 | ) | (14,774 | ) | (7,023 | )
+Net income | 35,885 | 26,882 | 31,330 | 13,166
+Less: Net income attributable to noncontrolling interest | 22,145 | 14,891 | 12,714 | 2,105
+Net income attributable to Immersion stockholders | 13,740 | 11,991 | 18,616 | 11,061
+Earnings per common share attributable to Immersion stockholders
+Basic | $ | 0.44 | $ | 0.37 | $ | 0.56 | $ | 0.34
+Diluted | $ | 0.44 | $ | 0.36 | $ | 0.56 | $ | 0.33
+Weighted-average common shares outstanding
+Basic | 33,237 | 32,838 | 33,196 | 32,728
+Diluted | 33,462 | 33,240 | 33,383 | 33,026
+IMMERSION CORPORATION
+Reconciliation of GAAP Net Income Attributable to Immersion Stockholders to Non-GAAP Net Income Attributable to Immersion Stockholders
+(In thousands, except per share amounts)
+(Unaudited)
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP net income attributable to Immersion stockholders (1) | $ | 13,740 | $ | 11,991 | $ | 18,616 | $ | 11,061
+Adjustments to GAAP Net income attributable to Immersion stockholders:
+Stock-based compensation | 2,912 | 2,726 | 4,950 | 7,204
+Depreciation and amortization expense | 5,216 | 10,502 | 15,435 | 20,899
+Other (income) expense | 2,610 | 4,296 | 1,958 | 7,192
+Incremental operating costs incurred due to BNED acquisition | — | 67 | 71 | 99
+Other nonrecurring charges | 29 | 10 | 42 | 43
+Non-GAAP Net income attributable to Immersion stockholders | 24,507 | 29,592 | 41,072 | 46,498
+Non-GAAP net income (loss) per diluted common share attributable to Immersion stockholders | 0.73 | 0.89 | 1.23 | 1.41
+Weighted average common shares outstanding - diluted | 33,462 | 33,240 | 33,383 | 33,026
+(1) The financial information presented includes the consolidated financial information of Barnes & Noble Education for the three and six months ended October 31, 2026 and 2025. For purposes of these consolidated financial statements, the results of Barnes & Noble Education herein have been aligned to the Company’s reporting periods.
+IMMERSION CORPORATION
+Reconciliation of GAAP Operating Expenses to Non-GAAP Operating Expenses
+(In thousands)
+(Unaudited)
+Three Months Ended October 31, | Six Months Ended October 31,
+2026 | 2025 | 2026 | 2025
+GAAP operating expenses (1) | $ | 87,797 | $ | 95,014 | $ | 168,163 | $ | 179,807
+Adjustments to GAAP operating Expenses
+Stock-based compensation | (2,912 | ) | (2,726 | ) | (4,950 | ) | (7,204 | )
+Depreciation and amortization expense | (5,216 | ) | (10,502 | ) | (15,435 | ) | (20,899 | )
+Other (income) expense | (2,610 | ) | (4,296 | ) | (1,958 | ) | (7,192 | )
+Incremental operating costs incurred due to BNED acquisition | — | (67 | ) | (71 | ) | (99 | )
+Other nonrecurring charges | (29 | ) | (10 | ) | (42 | ) | (43 | )
+Non-GAAP operating expense | $ | 77,030 | $ | 77,413 | $ | 145,707 | $ | 144,370
+(1) The financial information presented includes the consolidated financial information of Barnes & Noble Education for the three months and six ended October 31, 2026 and 2025. For purposes of these consolidated financial statements, the results of Barnes & Noble Education herein have been aligned to the Company’s reporting periods.
+Investor Contact:
+J. Michael Dodson
+Immersion Corporation
+mdodson@immersion.com
