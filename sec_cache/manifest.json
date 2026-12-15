@@ -1,58 +1,94 @@
 {
-  "fetched_at": "2026-12-14T17:40:27+08:00",
+  "fetched_at": "2026-12-15T23:22:39+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-13",
-    "end": "2026-12-14",
+    "start": "2026-12-14",
+    "end": "2026-12-15",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 13,
-  "answered": 10,
+  "requests": 19,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-13&enddt=2026-12-14",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-15",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 72 ms"
+      "detail": "HTTP 200, 15 KB in 145 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 60 ms"
+      "detail": "HTTP 200, 148 KB in 95 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 42 ms"
+      "detail": "HTTP 200, 156 KB in 70 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 39 ms"
+      "detail": "HTTP 200, 153 KB in 78 ms"
+    },
+    {
+      "name": "IMMERSION CORP filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 291 ms"
+    },
+    {
+      "name": "IMMERSION CORP press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/immr-ex99_1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 591 KB in 340 ms"
+    },
+    {
+      "name": "PURE BIOSCIENCE, INC. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 87 ms"
+    },
+    {
+      "name": "PURE BIOSCIENCE, INC. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 42 KB in 95 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 64 ms"
+      "detail": "HTTP 200, 3,175 KB in 122 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 71 ms"
+      "detail": "HTTP 200, 4,447 KB in 117 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 59 ms"
+      "detail": "HTTP 200, 2,745 KB in 134 ms"
+    },
+    {
+      "name": "IMMERSION CORP company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058811.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,937 KB in 309 ms"
+    },
+    {
+      "name": "PURE BIOSCIENCE, INC. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
+      "ok": true,
+      "detail": "HTTP 200, 1,594 KB in 125 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -70,7 +106,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 193 ms"
+      "detail": "HTTP 200, 1,242 KB in 112 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -82,18 +118,20 @@
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 98 ms"
+      "detail": "HTTP 200, 2,623 KB in 128 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 49 ms"
+      "detail": "HTTP 200, 709 KB in 211 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001006028.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001058811.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
@@ -101,6 +139,10 @@
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json"
+    "efts.sec.gov_search-index_from0.json",
+    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_index.json",
+    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_immr-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_index.json"
   ]
 }
