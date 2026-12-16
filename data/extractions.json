@@ -3031,5 +3031,95 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/0001493152-26-056663-index.htm",
     "saved_at": "2026-12-16T06:10:47+08:00"
+  },
+  {
+    "cik": "1482541",
+    "company": "BNB Standard Corp",
+    "accession": "0001482541-26-000098",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": {
+        "value": 22.1,
+        "unit": "USD millions",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Net Income: Reported net income of $22.1 million, or $0.42 per basic and diluted share."
+      }
+    },
+    "guidance": {
+      "text": "The company says its near-term priorities are to start staking, drive operational and strategic execution and resolve the pending AMA litigation.",
+      "quote": "the Company’s near-term priorities are focused on commencing staking operations, driving operational and strategic execution and resolving the pending AMA litigation"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "Net income was driven mainly by a $60.5 million unrealised gain on digital assets, partly offset by a $31.7 million loss on warrant liabilities.",
+        "quote": "Results were driven primarily by a $60.5 million unrealized gain on digital assets, of which $60.2 million related to BNB, partially offset by a $31.7 million non-cash loss on the change in fair value of warrant liabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Retail and Industry segment revenue was $7.0 million, down 2.0% from $7.1 million a year earlier.",
+        "quote": "Revenue from the Retail and Industry segment was $7.0 million, compared to $7.1 million in the prior-year quarter, a decrease of 2.0%"
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "Gross profit rose to $2.2 million and gross margin rose to 30.8% from 29.3%.",
+        "quote": "Gross profit was $2.2 million, compared to $2.1 million in the prior-year quarter, and gross margin increased to 30.8% from 29.3%."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The BNB price fell 36.0% between 31 October and 12 December 2026.",
+        "quote": "On December 12, 2026, the price of BNB was $449.62 at midnight UTC, a decrease of 36.0% from $703.06 at October 31, 2026."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports a profit from gains on BNB, but also a 36% fall in the BNB price since quarter end and extra collateral pledged after a margin call."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1482541-0001482541-26-000098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "saved_at": "2026-12-17T06:10:40+08:00"
+  },
+  {
+    "cik": "1587987",
+    "company": "NewtekOne, Inc.",
+    "accession": "0001628280-26-079107",
+    "release_date": "2026-12-15",
+    "period_end": "2026-12-15",
+    "period_label": "dividend announcement of 15 December 2026, no quarter given",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The Board declared a quarterly cash dividend of $0.19 per common share, payable on 2 January 2027.",
+        "quote": "its Board of Directors declared a quarterly cash dividend of $0.19 per share on the Company’s outstanding common stock. The dividend is payable on January 2, 2027"
+      }
+    ],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/1587987-0001628280-26-079107.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+    "saved_at": "2026-12-17T06:10:40+08:00"
   }
 ]
