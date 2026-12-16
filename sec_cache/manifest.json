@@ -1,94 +1,100 @@
 {
-  "fetched_at": "2026-12-15T23:40:30+08:00",
+  "fetched_at": "2026-12-16T17:29:17+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-14",
-    "end": "2026-12-15",
+    "start": "2026-12-15",
+    "end": "2026-12-16",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 19,
-  "answered": 16,
+  "requests": 20,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-15",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 15 KB in 202 ms"
+      "detail": "HTTP 200, 7 KB in 114 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 38 ms"
+      "detail": "HTTP 200, 148 KB in 97 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 21 ms"
+      "detail": "HTTP 200, 156 KB in 32 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 21 ms"
+      "detail": "HTTP 200, 153 KB in 44 ms"
     },
     {
-      "name": "IMMERSION CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/index.json",
+      "name": "BNB Standard Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 510 ms"
+      "detail": "HTTP 200, 2 KB in 169 ms"
     },
     {
-      "name": "IMMERSION CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1058811/000119312526495297/immr-ex99_1.htm",
+      "name": "BNB Standard Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
       "ok": true,
-      "detail": "HTTP 200, 591 KB in 182 ms"
+      "detail": "HTTP 200, 18 KB in 78 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/index.json",
+      "name": "NewtekOne, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 118 ms"
+      "detail": "HTTP 200, 2 KB in 116 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1006028/000149315226056663/ex99-1.htm",
+      "name": "NewtekOne, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 42 KB in 56 ms"
+      "detail": "HTTP 200, 11 KB in 77 ms"
+    },
+    {
+      "name": "NewtekOne, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
+      "ok": true,
+      "detail": "HTTP 200, 4 KB in 138 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 66 ms"
+      "detail": "HTTP 200, 3,175 KB in 56 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 53 ms"
+      "detail": "HTTP 200, 4,447 KB in 38 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 39 ms"
+      "detail": "HTTP 200, 2,745 KB in 66 ms"
     },
     {
-      "name": "IMMERSION CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001058811.json",
+      "name": "BNB Standard Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001482541.json",
       "ok": true,
-      "detail": "HTTP 200, 2,937 KB in 373 ms"
+      "detail": "HTTP 200, 2,072 KB in 41 ms"
     },
     {
-      "name": "PURE BIOSCIENCE, INC. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001006028.json",
+      "name": "NewtekOne, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 1,594 KB in 195 ms"
+      "detail": "HTTP 200, 1,257 KB in 92 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -106,7 +112,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 209 ms"
+      "detail": "HTTP 200, 1,242 KB in 72 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,21 +124,21 @@
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 238 ms"
+      "detail": "HTTP 200, 2,623 KB in 86 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 225 ms"
+      "detail": "HTTP 200, 709 KB in 205 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001006028.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001058811.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001482541.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001901637.json",
@@ -140,9 +146,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1006028_000149315226056663_index.json",
-    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_immr-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_1058811_000119312526495297_index.json"
+    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_exhibit991-earningsrelea.htm",
+    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_index.json",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
+    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json"
   ]
 }
