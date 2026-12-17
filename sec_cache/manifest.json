@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T17:36:52+08:00",
+  "fetched_at": "2026-12-17T09:45:45+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-15",
+    "start": "2026-12-16",
     "end": "2026-12-16",
     "first_run": false,
     "note": null
@@ -14,87 +14,81 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 232 ms"
+      "detail": "HTTP 200, 10 KB in 184 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 115 ms"
+      "detail": "HTTP 200, 149 KB in 24 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 87 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 82 ms"
+      "detail": "HTTP 200, 153 KB in 19 ms"
     },
     {
-      "name": "BNB Standard Corp filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/index.json",
+      "name": "ABM INDUSTRIES INC /DE/ filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 75 ms"
+      "detail": "HTTP 200, 1 KB in 58 ms"
     },
     {
-      "name": "BNB Standard Corp press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+      "name": "ABM INDUSTRIES INC /DE/ press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 133 ms"
+      "detail": "HTTP 200, 591 KB in 37 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/index.json",
+      "name": "JABIL INC filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/index.json",
       "ok": true,
-      "detail": "HTTP 200, 2 KB in 65 ms"
+      "detail": "HTTP 200, 1 KB in 25 ms"
     },
     {
-      "name": "NewtekOne, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
+      "name": "JABIL INC press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 11 KB in 79 ms"
-    },
-    {
-      "name": "NewtekOne, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
-      "ok": true,
-      "detail": "HTTP 200, 4 KB in 59 ms"
+      "detail": "HTTP 200, 183 KB in 28 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 105 ms"
+      "detail": "HTTP 200, 3,175 KB in 28 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 194 ms"
+      "detail": "HTTP 200, 4,447 KB in 25 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 112 ms"
+      "detail": "HTTP 200, 2,745 KB in 24 ms"
     },
     {
-      "name": "BNB Standard Corp company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001482541.json",
+      "name": "ABM INDUSTRIES INC /DE/ company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771497.json",
       "ok": true,
-      "detail": "HTTP 200, 2,072 KB in 158 ms"
+      "detail": "HTTP 200, 3,405 KB in 892 ms"
     },
     {
-      "name": "NewtekOne, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
+      "name": "JABIL INC company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 215 ms"
+      "detail": "HTTP 200, 3,854 KB in 365 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -112,7 +106,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 350 ms"
+      "detail": "HTTP 200, 1,242 KB in 23 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -124,20 +118,27 @@
       "name": "STAR GROUP, L.P. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
       "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 163 ms"
+      "detail": "HTTP 200, 2,623 KB in 3036 ms"
     },
     {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 173 ms"
+      "detail": "HTTP 200, 709 KB in 46 ms"
+    },
+    {
+      "name": "NewtekOne, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
+      "ok": true,
+      "detail": "HTTP 200, 1,257 KB in 129 ms"
     }
   ],
   "files": [
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000771497.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000898293.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001482541.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
@@ -146,10 +147,9 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_exhibit991-earningsrelea.htm",
-    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_index.json",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_0001628280-26-079107-index.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_a4q26dividendannouncemen.htm",
-    "www.sec.gov_Archives_edgar_data_1587987_000162828026079107_index.json"
+    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_abm-ex99_1.htm",
+    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_index.json",
+    "www.sec.gov_Archives_edgar_data_898293_000162828026079456_index.json",
+    "www.sec.gov_Archives_edgar_data_898293_000162828026079456_jbl-20261216ex991.htm"
   ]
 }
