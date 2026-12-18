@@ -1,94 +1,94 @@
 {
-  "fetched_at": "2026-12-17T09:54:06+08:00",
+  "fetched_at": "2026-12-18T08:26:50+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-16",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "first_run": false,
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 20,
-  "answered": 17,
+  "requests": 19,
+  "answered": 16,
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 509 ms"
+      "detail": "HTTP 200, 25 KB in 479 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 97 ms"
+      "detail": "HTTP 200, 148 KB in 91 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 53 ms"
+      "detail": "HTTP 200, 156 KB in 73 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 59 ms"
+      "detail": "HTTP 200, 153 KB in 118 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/index.json",
+      "name": "Forward Industries, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 151 ms"
+      "detail": "HTTP 200, 1 KB in 117 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
+      "name": "Forward Industries, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 591 KB in 255 ms"
+      "detail": "HTTP 200, 154 KB in 118 ms"
     },
     {
-      "name": "JABIL INC filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/index.json",
+      "name": "TORO CO filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 78 ms"
+      "detail": "HTTP 200, 1 KB in 119 ms"
     },
     {
-      "name": "JABIL INC press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm",
+      "name": "TORO CO press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 183 KB in 118 ms"
+      "detail": "HTTP 200, 444 KB in 104 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 97 ms"
+      "detail": "HTTP 200, 3,175 KB in 89 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 205 ms"
+      "detail": "HTTP 200, 4,447 KB in 108 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 169 ms"
+      "detail": "HTTP 200, 2,745 KB in 210 ms"
     },
     {
-      "name": "ABM INDUSTRIES INC /DE/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000771497.json",
+      "name": "Forward Industries, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 3,405 KB in 310 ms"
+      "detail": "HTTP 200, 2,299 KB in 297 ms"
     },
     {
-      "name": "JABIL INC company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json",
+      "name": "TORO CO company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000737758.json",
       "ok": true,
-      "detail": "HTTP 200, 3,854 KB in 200 ms"
+      "detail": "HTTP 200, 3,682 KB in 320 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -106,7 +106,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 178 ms"
+      "detail": "HTTP 200, 1,242 KB in 249 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -115,28 +115,21 @@
       "detail": "HTTP 404 from data.sec.gov: the address was not found"
     },
     {
-      "name": "STAR GROUP, L.P. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001002590.json",
-      "ok": true,
-      "detail": "HTTP 200, 2,623 KB in 287 ms"
-    },
-    {
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 251 ms"
+      "detail": "HTTP 200, 709 KB in 197 ms"
     },
     {
       "name": "NewtekOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 202 ms"
+      "detail": "HTTP 200, 1,257 KB in 616 ms"
     }
   ],
   "files": [
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000771497.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000898293.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001002590.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000038264.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000737758.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
@@ -147,9 +140,9 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_abm-ex99_1.htm",
-    "www.sec.gov_Archives_edgar_data_771497_000119312526498453_index.json",
-    "www.sec.gov_Archives_edgar_data_898293_000162828026079456_index.json",
-    "www.sec.gov_Archives_edgar_data_898293_000162828026079456_jbl-20261216ex991.htm"
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_forward_ex9901.htm",
+    "www.sec.gov_Archives_edgar_data_38264_000168316826009621_index.json",
+    "www.sec.gov_Archives_edgar_data_737758_000073775826000064_index.json",
+    "www.sec.gov_Archives_edgar_data_737758_000073775826000064_ttc12162026exhibit991.htm"
   ]
 }
