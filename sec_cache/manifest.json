@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T08:26:50+08:00",
+  "fetched_at": "2026-12-18T08:58:43+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,79 +16,79 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 479 ms"
+      "detail": "HTTP 200, 25 KB in 147 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 91 ms"
+      "detail": "HTTP 200, 148 KB in 189 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 73 ms"
+      "detail": "HTTP 200, 156 KB in 193 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 118 ms"
+      "detail": "HTTP 200, 153 KB in 161 ms"
     },
     {
       "name": "Forward Industries, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 117 ms"
+      "detail": "HTTP 200, 1 KB in 143 ms"
     },
     {
       "name": "Forward Industries, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_ex9901.htm",
       "ok": true,
-      "detail": "HTTP 200, 154 KB in 118 ms"
+      "detail": "HTTP 200, 154 KB in 178 ms"
     },
     {
       "name": "TORO CO filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 119 ms"
+      "detail": "HTTP 200, 1 KB in 161 ms"
     },
     {
       "name": "TORO CO press release",
       "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 444 KB in 104 ms"
+      "detail": "HTTP 200, 444 KB in 276 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 89 ms"
+      "detail": "HTTP 200, 3,175 KB in 331 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 108 ms"
+      "detail": "HTTP 200, 4,447 KB in 319 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 210 ms"
+      "detail": "HTTP 200, 2,745 KB in 255 ms"
     },
     {
       "name": "Forward Industries, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000038264.json",
       "ok": true,
-      "detail": "HTTP 200, 2,299 KB in 297 ms"
+      "detail": "HTTP 200, 2,299 KB in 341 ms"
     },
     {
       "name": "TORO CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000737758.json",
       "ok": true,
-      "detail": "HTTP 200, 3,682 KB in 320 ms"
+      "detail": "HTTP 200, 3,682 KB in 302 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -106,7 +106,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 249 ms"
+      "detail": "HTTP 200, 1,242 KB in 683 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,13 +118,13 @@
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 197 ms"
+      "detail": "HTTP 200, 709 KB in 386 ms"
     },
     {
       "name": "NewtekOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 616 ms"
+      "detail": "HTTP 200, 1,257 KB in 385 ms"
     }
   ],
   "files": [
