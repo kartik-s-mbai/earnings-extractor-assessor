@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T07:50:03+08:00",
+  "fetched_at": "2026-12-20T07:58:52+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,73 +16,73 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-19",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 180 ms"
+      "detail": "HTTP 200, 32 KB in 94 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 68 ms"
+      "detail": "HTTP 200, 148 KB in 151 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 40 ms"
+      "detail": "HTTP 200, 156 KB in 38 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 40 ms"
+      "detail": "HTTP 200, 153 KB in 36 ms"
     },
     {
       "name": "Avere Therapeutics, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 68 ms"
+      "detail": "HTTP 200, 4 KB in 241 ms"
     },
     {
       "name": "Avere Therapeutics, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1661059/000119312526500385/d190678dex991.htm",
       "ok": true,
-      "detail": "HTTP 200, 230 KB in 122 ms"
+      "detail": "HTTP 200, 230 KB in 128 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 64 ms"
+      "detail": "HTTP 200, 1 KB in 116 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX press release",
       "url": "https://www.sec.gov/Archives/edgar/data/313364/000110465926139113/tm2632275d1_ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 7 KB in 68 ms"
+      "detail": "HTTP 200, 7 KB in 161 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 66 ms"
+      "detail": "HTTP 200, 3,175 KB in 69 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 73 ms"
+      "detail": "HTTP 200, 4,447 KB in 56 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 52 ms"
+      "detail": "HTTP 200, 2,745 KB in 61 ms"
     },
     {
       "name": "Avere Therapeutics, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001661059.json",
       "ok": true,
-      "detail": "HTTP 200, 1,120 KB in 721 ms"
+      "detail": "HTTP 200, 1,120 KB in 65 ms"
     },
     {
       "name": "MESA ROYALTY TRUST/TX company facts",
@@ -106,7 +106,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 193 ms"
+      "detail": "HTTP 200, 1,242 KB in 204 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -118,13 +118,13 @@
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 215 ms"
+      "detail": "HTTP 200, 709 KB in 169 ms"
     },
     {
       "name": "NewtekOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 107 ms"
+      "detail": "HTTP 200, 1,257 KB in 171 ms"
     }
   ],
   "files": [
