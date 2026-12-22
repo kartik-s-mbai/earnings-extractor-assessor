@@ -3121,5 +3121,136 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/a4q26dividendannouncemen.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1587987/000162828026079107/0001628280-26-079107-index.htm",
     "saved_at": "2026-12-17T06:10:40+08:00"
+  },
+  {
+    "cik": "356037",
+    "company": "CSP INC /MA/",
+    "accession": "0001104659-26-139197",
+    "release_date": "2026-12-18",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 14.8,
+        "unit": "USD millions",
+        "quote": "Revenue for the fiscal fourth quarter ended September 30, 2026, increased slightly to $14.8 million compared with $14.5 million for the fiscal fourth quarter ended September 30, 2025."
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": -7.2,
+        "unit": "USD millions",
+        "quote": "The Company reported a net loss of $7.2 million, or $0.75 per diluted common share, for the fiscal fourth quarter"
+      },
+      "diluted_eps": {
+        "value": -0.75,
+        "unit": "USD per share",
+        "quote": "The Company reported a net loss of $7.2 million, or $0.75 per diluted common share, for the fiscal fourth quarter"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Vendor delivery constraints have delayed turning some orders into revenue, while the record backlog reflects customer demand.",
+        "quote": "Although vendor delivery constraints have delayed the conversion of certain orders into revenue, our record backlog reflects the strength of customer demand and the value our solutions bring to their businesses."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Gross margin for the quarter was 30.9% of sales, compared with 36.5% a year earlier.",
+        "quote": "Gross margin was 30.9% of sales compared with 36.5% in the fiscal fourth quarter of 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "Two non-cash items, a pension expense and a tax valuation allowance, totalled about $7.0 million in the quarter.",
+        "quote": "Together, these items totaled approximately $7.0 million, or $0.73 per diluted share, and neither resulted in a cash outflow."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO is confident that demand will turn into revenue as delivery conditions improve.",
+        "quote": "We remain confident in our ability to convert this demand into revenue as delivery conditions improve."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of strong demand, record backlog and meaningful progress, while noting that hardware delivery delays affect the timing of revenue."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/356037-0001104659-26-139197.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/cspi-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/356037/000110465926139197/0001104659-26-139197-index.htm",
+    "saved_at": "2026-12-23T06:10:41+08:00"
+  },
+  {
+    "cik": "1467373",
+    "company": "Accenture plc",
+    "accession": "0001467373-26-000056",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 19436.395,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 19,436,395"
+      },
+      "operating_income": {
+        "value": 3337.548,
+        "unit": "USD millions",
+        "quote": "OPERATING INCOME | 3,337,548"
+      },
+      "net_income": {
+        "value": 2439.118,
+        "unit": "USD millions",
+        "quote": "NET INCOME ATTRIBUTABLE TO ACCENTURE PLC | $ | 2,439,118"
+      },
+      "diluted_eps": {
+        "value": 4.06,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 4.06"
+      }
+    },
+    "guidance": {
+      "text": "Accenture continues to expect full-year fiscal 2027 revenue growth of 3% to 6% in local currency.",
+      "quote": "Company continues to expect full-year fiscal 2027 revenue growth to be 3% to 6% in local currency"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenues were $19.4 billion, up 4% in US dollars and 5% in local currency.",
+        "quote": "Revenues of $19.4 billion, an increase of 4% in U.S. dollars and 5% in local currency"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "GAAP operating margin was 17.2%, up 190 basis points, and up 20 basis points on last year's adjusted margin.",
+        "quote": "GAAP operating margin of 17.2%, an increase of 190 basis points, and an increase of 20 basis points compared to adjusted¹ operating margin"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says demand for reinvention remains strong, with $21.5 billion in bookings.",
+        "quote": "We continue to see strong demand for reinvention, with $21.5 billion in bookings and 32 quarterly client bookings of $100 million or more."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the strong start to fiscal 2027 reinforces confidence in the full-year outlook.",
+        "quote": "Our strong start to fiscal 2027 reinforces our confidence in our full-year outlook, and we remain focused on executing our strategy for long-term growth."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes strong demand and a strong start to fiscal 2027 that reinforces confidence in the full-year outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1467373-0001467373-26-000056.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+    "saved_at": "2026-12-23T06:10:41+08:00"
   }
 ]
