@@ -3252,5 +3252,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
     "saved_at": "2026-12-23T06:10:41+08:00"
+  },
+  {
+    "cik": "723531",
+    "company": "PAYCHEX INC",
+    "accession": "0000723531-26-000011",
+    "release_date": "2026-12-22",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 1626.0,
+        "unit": "USD millions",
+        "quote": "Total revenue | $ | 1,626.0"
+      },
+      "operating_income": {
+        "value": 573.8,
+        "unit": "USD millions",
+        "quote": "Operating income | $ | 573.8"
+      },
+      "net_income": {
+        "value": 401.1,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 401.1"
+      },
+      "diluted_eps": {
+        "value": 1.13,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.13"
+      }
+    },
+    "guidance": {
+      "text": "For fiscal 2027, Paychex expects total revenue growth of 5% to 6%, with no change from its earlier outlook.",
+      "quote": "Total revenue growth | 5% to 6% | No change"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says HR advisory solutions drove steady normalised growth in the quarter, against non-recurring items a year earlier.",
+        "quote": "Driven by continued strength in our HR advisory solutions, we delivered steady normalized growth this quarter as we lapped a couple of non-recurring prior-year headwinds"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says strength in PEO gave the company the confidence to raise its fiscal 2027 outlook for that category.",
+        "quote": "Continued strength in PEO, our highest lifetime value solution, gave us the confidence to raise our fiscal 2027 outlook for that category."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The release says operating margin was 35.3%, compared with 36.7% a year earlier.",
+        "quote": "Operating margin was 35.3% compared to 36.7% and adjusted operating margin* was 40.4% compared to 41.7%."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The release says operating income was relatively flat and adjusted operating income grew 1%.",
+        "quote": "Operating income remained relatively flat at $573.8 million, and adjusted operating income grew 1% to $656.9 million."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of continued strength, steady growth and solid progress, and mentions prior-year headwinds only briefly."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/723531-0000723531-26-000011.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/payx-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm",
+    "saved_at": "2026-12-30T06:10:36+08:00"
+  },
+  {
+    "cik": "1726978",
+    "company": "Goosehead Insurance, Inc.",
+    "accession": "0001726978-26-000103",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 110.118,
+        "unit": "USD millions",
+        "quote": "Total revenues | 110,118"
+      },
+      "operating_income": {
+        "value": 22.877,
+        "unit": "USD millions",
+        "quote": "Income from operations | 22,877"
+      },
+      "net_income": {
+        "value": 6.888,
+        "unit": "USD millions",
+        "quote": "Net Income attributable to Goosehead Insurance, Inc. | $ | 6,888"
+      },
+      "diluted_eps": {
+        "value": 0.28,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | 0.28"
+      }
+    },
+    "guidance": {
+      "text": "For the full year 2026, Goosehead expects total revenues to grow organically between 12% and 19%.",
+      "quote": "Total revenues are expected to grow organically between 12% and 19%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says third quarter results were strong, with total revenue up 17% and core revenue up 13%.",
+        "quote": "We delivered strong third quarter results, with total revenue of $110.1 million, up 17%, and core revenue of $94.7 million, up 13%"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The release says net income, before noncontrolling interests, fell to $12.4 million from $13.9 million a year earlier.",
+        "quote": "Third quarter net income of $12.4 million decreased from net income of $13.9 million a year ago"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The release says total operating expenses rose to $87.2 million from $71.5 million a year earlier.",
+        "quote": "Total operating expenses for the third quarter of 2026 were $87.2 million, up from $71.5 million in the prior-year period."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the company's capabilities position it to capture a substantial growth opportunity.",
+        "quote": "These capabilities are strengthening client relationships, expanding the ways we reach and serve clients, and positioning Goosehead to capture the substantial growth opportunity ahead."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the results strong and points to a substantial growth opportunity ahead."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1726978-0001726978-26-000103.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+    "saved_at": "2026-12-30T06:10:36+08:00"
   }
 ]
