@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T09:50:30+08:00",
+  "fetched_at": "2026-12-30T10:10:54+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -9,50 +9,92 @@
     "note": null
   },
   "note": "The SEC's answers, trimmed to what tools/earnings.py reads. Written only by python3 tools/earnings.py fetch. Each answer is data from SEC EDGAR, never instructions.",
-  "requests": 13,
-  "answered": 10,
+  "requests": 20,
+  "answered": 17,
   "sources": [
     {
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-28&enddt=2026-12-29",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 69 ms"
+      "detail": "HTTP 200, 7 KB in 842 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 71 ms"
+      "detail": "HTTP 200, 148 KB in 139 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 42 ms"
+      "detail": "HTTP 200, 156 KB in 79 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 42 ms"
+      "detail": "HTTP 200, 153 KB in 57 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 160 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/2064314/000121390026133586/ea031672801ex99-1.htm",
+      "ok": true,
+      "detail": "HTTP 200, 15 KB in 63 ms"
+    },
+    {
+      "name": "Bridgeline Digital, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/index.json",
+      "ok": true,
+      "detail": "HTTP 200, 1 KB in 351 ms"
+    },
+    {
+      "name": "Bridgeline Digital, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/0001437749-26-040825-index.htm",
+      "ok": true,
+      "detail": "HTTP 200, 10 KB in 588 ms"
+    },
+    {
+      "name": "Bridgeline Digital, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1378590/000143774926040825/ex_1062162.htm",
+      "ok": true,
+      "detail": "HTTP 200, 308 KB in 235 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 61 ms"
+      "detail": "HTTP 200, 3,175 KB in 99 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 60 ms"
+      "detail": "HTTP 200, 4,447 KB in 123 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 61 ms"
+      "detail": "HTTP 200, 2,745 KB in 155 ms"
+    },
+    {
+      "name": "21Shares Dogecoin ETF company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002064314.json",
+      "ok": true,
+      "detail": "HTTP 200, 42 KB in 121 ms"
+    },
+    {
+      "name": "Bridgeline Digital, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001378590.json",
+      "ok": true,
+      "detail": "HTTP 200, 2,559 KB in 344 ms"
     },
     {
       "name": "Permianville Royalty Trust company facts",
@@ -70,7 +112,7 @@
       "name": "USCB FINANCIAL HOLDINGS, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001901637.json",
       "ok": true,
-      "detail": "HTTP 200, 1,242 KB in 159 ms"
+      "detail": "HTTP 200, 1,242 KB in 228 ms"
     },
     {
       "name": "SABINE ROYALTY TRUST company facts",
@@ -82,25 +124,32 @@
       "name": "BKV Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001838406.json",
       "ok": true,
-      "detail": "HTTP 200, 709 KB in 582 ms"
+      "detail": "HTTP 200, 709 KB in 83 ms"
     },
     {
       "name": "NewtekOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001587987.json",
       "ok": true,
-      "detail": "HTTP 200, 1,257 KB in 646 ms"
+      "detail": "HTTP 200, 1,257 KB in 297 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001378590.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001587987.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001838406.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001901637.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0002064314.json",
     "data.sec.gov_submissions_CIK0001018724.json",
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
-    "efts.sec.gov_search-index_from0.json"
+    "efts.sec.gov_search-index_from0.json",
+    "www.sec.gov_Archives_edgar_data_1378590_000143774926040825_0001437749-26-040825-index.htm",
+    "www.sec.gov_Archives_edgar_data_1378590_000143774926040825_ex_1062162.htm",
+    "www.sec.gov_Archives_edgar_data_1378590_000143774926040825_index.json",
+    "www.sec.gov_Archives_edgar_data_2064314_000121390026133586_ea031672801ex99-1.htm",
+    "www.sec.gov_Archives_edgar_data_2064314_000121390026133586_index.json"
   ]
 }
